@@ -1,0 +1,138 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-light.svg" alt="Awesome DeepJSCC" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://awesome.re"><img src="https://img.shields.io/badge/awesome-DeepJSCC-0F766E?style=flat-square&labelColor=111827" alt="Awesome DeepJSCC"></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/papers-12-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
+  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-8-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
+  <a href="#updates"><img src="https://img.shields.io/badge/updated-2026--12--13-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
+  <a href="https://github.com/selimfirat/awesome-deep-jscc/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/selimfirat/awesome-deep-jscc/ci.yml?branch=main&label=checks&style=flat-square&color=0F766E&labelColor=111827" alt="Repo Integrity Checks"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
+</p>
+
+Curated list of papers, benchmarks, and repositories on **DeepJSCC**.
+
+## Contents
+
+- [Papers](#papers)
+  - [Foundational DeepJSCC & Adaptive Architectures](#foundational-deepjscc-adaptive-architectures) (5)
+  - [Generative & Diffusion-Based JSCC](#generative-diffusion-based-jscc) (2)
+  - [Distributed, Multi-User & NOMA JSCC](#distributed-multi-user-noma-jscc) (3)
+  - [Nonlinear Transform & Digital-Modulation JSCC](#nonlinear-transform-digital-modulation-jscc) (2)
+- [Open-Source Repositories](#open-source-repositories) (8)
+  - [Paper Implementations](#paper-implementations)
+  - [Simulation Toolkits & Frameworks](#simulation-toolkits-frameworks)
+- [Datasets & Benchmarks](#datasets--benchmarks) (1)
+- [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
+- [Data Files](#data-files)
+- [Updates](#updates)
+- [Contributing](#contributing)
+
+## Papers
+
+### Foundational DeepJSCC & Adaptive Architectures
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Deep Joint Source-Channel Coding for Wireless Image Transmission**](https://arxiv.org/abs/1809.01733) | IEEE Transactions on Cognitive Communications and Networking | Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1809.01733) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1809.01733) | <a><img src="https://img.shields.io/badge/2019-111827?style=flat-square" alt="2019"></a> | <a><img src="https://img.shields.io/badge/2k-0F766E?style=flat-square" alt="2k"></a> |
+| [**DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback**](https://arxiv.org/abs/1911.11174) | IEEE Journal on Selected Areas in Information Theory | Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1911.11174) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1911.11174) | <a><img src="https://img.shields.io/badge/2020-111827?style=flat-square" alt="2020"></a> | <a><img src="https://img.shields.io/badge/612-0F766E?style=flat-square" alt="612"></a> |
+| [**Deep Learning for Joint Source-Channel Coding of Text**](https://arxiv.org/abs/1802.06832) | IEEE International Conference on Acoustics Speech and Signal Processing | Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1802.06832) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1802.06832) | <a><img src="https://img.shields.io/badge/2018-111827?style=flat-square" alt="2018"></a> | <a><img src="https://img.shields.io/badge/553-0F766E?style=flat-square" alt="553"></a> |
+| [**SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding**](https://arxiv.org/abs/2308.09361) | IEEE Transactions on Cognitive Communications and Networking | Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2308.09361) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2308.09361) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/semcomm/SwinJSCC) | <a><img src="https://img.shields.io/badge/2024-111827?style=flat-square" alt="2024"></a> | <a><img src="https://img.shields.io/badge/358-0F766E?style=flat-square" alt="358"></a> |
+| [**WITT: A Wireless Image Transmission Transformer for Semantic Communications**](https://arxiv.org/abs/2211.00937) | IEEE International Conference on Acoustics Speech and Signal Processing | Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2211.00937) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2211.00937) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/KeYang8/WITT) | <a><img src="https://img.shields.io/badge/2023-111827?style=flat-square" alt="2023"></a> | <a><img src="https://img.shields.io/badge/294-0F766E?style=flat-square" alt="294"></a> |
+
+### Generative & Diffusion-Based JSCC
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Generative Joint Source-Channel Coding for Semantic Image Transmission**](https://arxiv.org/abs/2211.13772) | IEEE JSAC | Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2211.13772) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2211.13772) | <a><img src="https://img.shields.io/badge/2023-111827?style=flat-square" alt="2023"></a> | <a><img src="https://img.shields.io/badge/268-0F766E?style=flat-square" alt="268"></a> |
+| [**High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models**](https://arxiv.org/abs/2309.15889) | IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS) | Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2309.15889) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2309.15889) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/ipc-lab/deepjscc-diffusion) | <a><img src="https://img.shields.io/badge/2024-111827?style=flat-square" alt="2024"></a> | <a><img src="https://img.shields.io/badge/63-0F766E?style=flat-square" alt="63"></a> |
+
+### Distributed, Multi-User & NOMA JSCC
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel**](https://arxiv.org/abs/2211.09920) | International Conference on Communications | Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2211.09920) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2211.09920) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/ipc-lab/deepjscc-noma) | <a><img src="https://img.shields.io/badge/2023-111827?style=flat-square" alt="2023"></a> | <a><img src="https://img.shields.io/badge/49-0F766E?style=flat-square" alt="49"></a> |
+| [**Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information**](https://arxiv.org/abs/2310.04311) | ICML | Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2310.04311) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2310.04311) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/ipc-lab/deepjscc-wz) | <a><img src="https://img.shields.io/badge/2024-111827?style=flat-square" alt="2024"></a> | <a><img src="https://img.shields.io/badge/18-0F766E?style=flat-square" alt="18"></a> |
+| [**Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding**](https://arxiv.org/abs/2504.03690) | IEEE TWC | Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2504.03690) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2504.03690) | <a><img src="https://img.shields.io/badge/2026-111827?style=flat-square" alt="2026"></a> | <a><img src="https://img.shields.io/badge/5-0F766E?style=flat-square" alt="5"></a> |
+
+### Nonlinear Transform & Digital-Modulation JSCC
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Nonlinear Transform Source-Channel Coding for Semantic Communications**](https://arxiv.org/abs/2112.10961) | IEEE JSAC | Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2112.10961) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2112.10961) | <a><img src="https://img.shields.io/badge/2022-111827?style=flat-square" alt="2022"></a> | <a><img src="https://img.shields.io/badge/478-0F766E?style=flat-square" alt="478"></a> |
+| [**DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding**](https://arxiv.org/abs/2111.13042) | IEEE Journal on Selected Areas in Information Theory | Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2111.13042) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2111.13042) | <a><img src="https://img.shields.io/badge/2022-111827?style=flat-square" alt="2022"></a> | <a><img src="https://img.shields.io/badge/203-0F766E?style=flat-square" alt="203"></a> |
+
+## Open-Source Repositories
+
+Official paper implementations and core open-source libraries ordered by GitHub stars within each subsection.
+
+### Paper Implementations
+
+| Repository | Paper | Focus | Stars |
+| :--- | :--- | :--- | :---: |
+| [**KeYang8/WITT**](https://github.com/KeYang8/WITT) | [WITT](https://arxiv.org/abs/2211.00937) | Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission. | <a><img src="https://img.shields.io/badge/%E2%98%85-215-0F766E?style=flat-square&labelColor=111827" alt="★ 215"></a> |
+| [**semcomm/SwinJSCC**](https://github.com/semcomm/SwinJSCC) | [SwinJSCC](https://arxiv.org/abs/2308.09361) | Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC. | <a><img src="https://img.shields.io/badge/%E2%98%85-213-0F766E?style=flat-square&labelColor=111827" alt="★ 213"></a> |
+| [**SongjieXie/Discrete-TaskOriented-JSCC**](https://github.com/SongjieXie/Discrete-TaskOriented-JSCC) |  | Discrete task-oriented JSCC implementation with digital modulation constraints. | <a><img src="https://img.shields.io/badge/%E2%98%85-56-0F766E?style=flat-square&labelColor=111827" alt="★ 56"></a> |
+| [**ipc-lab/deepjscc-noma**](https://github.com/ipc-lab/deepjscc-noma) | [MAC-DeepJSCC](https://arxiv.org/abs/2211.09920) | Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding. | <a><img src="https://img.shields.io/badge/%E2%98%85-34-0F766E?style=flat-square&labelColor=111827" alt="★ 34"></a> |
+| [**ipc-lab/deepjscc-wz**](https://github.com/ipc-lab/deepjscc-wz) | [DeepJSCC-WZ](https://arxiv.org/abs/2310.04311) | Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding. | <a><img src="https://img.shields.io/badge/%E2%98%85-26-0F766E?style=flat-square&labelColor=111827" alt="★ 26"></a> |
+| [**ipc-lab/deepjscc-diffusion**](https://github.com/ipc-lab/deepjscc-diffusion) | [Diffusion-JSCC](https://arxiv.org/abs/2309.15889) | Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios. | <a><img src="https://img.shields.io/badge/%E2%98%85-16-0F766E?style=flat-square&labelColor=111827" alt="★ 16"></a> |
+
+### Simulation Toolkits & Frameworks
+
+| Repository | Description | Stars |
+| :--- | :--- | :---: |
+| [**NVlabs/sionna**](https://github.com/NVlabs/sionna) | GPU-accelerated open-source library for physical-layer wireless communication research. | <a><img src="https://img.shields.io/badge/%E2%98%85-1.8k-0F766E?style=flat-square&labelColor=111827" alt="★ 1.8k"></a> |
+| [**ipc-lab/kaira**](https://github.com/ipc-lab/kaira) | PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding. | <a><img src="https://img.shields.io/badge/%E2%98%85-63-0F766E?style=flat-square&labelColor=111827" alt="★ 63"></a> |
+
+## Datasets & Benchmarks
+
+| Benchmark | Type | Focus |
+| :--- | :--- | :--- |
+| [**Kaira Simulation Toolkit**](https://github.com/ipc-lab/kaira) | PyTorch Toolkit | Modular AWGN, Rayleigh fading, modulation, and DeepJSCC evaluation benchmarks. |
+
+## Scope and Inclusion Criteria
+
+Included entries directly study at least one of the following areas:
+- End-to-end neural joint source-channel coding (DeepJSCC) for images, video, text, and multimodal data
+- Generative and diffusion-aided JSCC for high perceptual quality wireless transmission
+- Distributed, multiple-access (MAC), NOMA, and side-information DeepJSCC
+- Constellation-constrained, variable-rate, and nonlinear transform JSCC architectures and simulation toolkits
+
+Pure wireless resource allocation papers without learned joint source-channel coding encoders or decoders are excluded from the paper tables.
+
+## FAQ
+
+**What is Deep Joint Source-Channel Coding (DeepJSCC)?**  
+DeepJSCC replaces separate source compression and channel coding with an end-to-end neural encoder and decoder that maps source signals directly to channel inputs, avoiding the cliff effect under varying SNR.
+
+**What open-source PyTorch toolkits support DeepJSCC research?**  
+Kaira (ipc-lab/kaira) provides a modular PyTorch simulation toolkit for wireless channels, DeepJSCC, and channel coding, alongside official paper repos such as SwinJSCC, deepjscc-noma, deepjscc-wz, and deepjscc-diffusion.
+
+**Where can AI agents and scripts access machine-readable data?**  
+Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.
+
+## Data Files & AI Agents
+
+- [`llms.txt`](./llms.txt): Concise index following the `llmstxt.org` specification for AI agents and RAG pipelines.
+- [`llms-full.txt`](./llms-full.txt): Complete, badge-free single-file Markdown digest of every paper, repository, benchmark, and FAQ.
+- [`catalog.jsonld`](./catalog.jsonld): Schema.org JSON-LD graph (`Dataset`, `ScholarlyArticle`, `SoftwareSourceCode`, `FAQPage`).
+- [`papers.json`](./papers.json): Machine-readable metadata for all papers (title, authors, year, OpenAlex citation count, venue, arXiv ID, DOI, code URL, category, and summary).
+- [`repos.json`](./repos.json): Machine-readable metadata for all open-source repositories (slug, URL, GitHub star count, category, and description).
+- [`papers.bib`](./papers.bib): BibTeX entries ready for LaTeX, Zotero, or JabRef.
+
+## Updates
+
+Citation counts (OpenAlex), repository star counts (GitHub), and newly published implementations are refreshed automatically on a recurring schedule, with structural and link integrity verified via `scripts/validate_catalog.py`.
+
+## Contributing
+
+To suggest a missing paper, implementation, or correction, open an issue or pull request following [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+## License
+
+This repository is dedicated to the public domain under [CC0 1.0 Universal](./LICENSE).

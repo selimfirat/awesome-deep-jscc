@@ -1,0 +1,466 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset",
+      "name": "Awesome DeepJSCC",
+      "description": "Curated, weekly-updated list of papers and open-source repos on Deep Joint Source-Channel Coding (DeepJSCC, SwinJSCC, NTSCC, Diffusion JSCC, Distributed/NOMA JSCC, Kaira).",
+      "url": "https://github.com/selimfirat/awesome-deep-jscc",
+      "dateModified": "2026-12-13",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "keywords": [
+        "deep-jscc",
+        "joint-source-channel-coding",
+        "semantic-communication",
+        "wireless-communications",
+        "diffusion-models",
+        "noma",
+        "kaira",
+        "swinjscc",
+        "awesome-list",
+        "machine-learning",
+        "research-papers",
+        "llms-txt",
+        "6g"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "llms.txt",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/llms.txt"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "llms-full.txt",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/llms-full.txt"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "papers.json",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/papers.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "repos.json",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/repos.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "papers.bib",
+          "encodingFormat": "application/x-bibtex",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/papers.bib"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "catalog.jsonld",
+          "encodingFormat": "application/ld+json",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/catalog.jsonld"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Deep Joint Source-Channel Coding (DeepJSCC)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DeepJSCC replaces separate source compression and channel coding with an end-to-end neural encoder and decoder that maps source signals directly to channel inputs, avoiding the cliff effect under varying SNR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What open-source PyTorch toolkits support DeepJSCC research?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kaira (ipc-lab/kaira) provides a modular PyTorch simulation toolkit for wireless channels, DeepJSCC, and channel coding, alongside official paper repos such as SwinJSCC, deepjscc-noma, deepjscc-wz, and deepjscc-diffusion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can AI agents and scripts access machine-readable data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-1",
+      "name": "Deep Joint Source-Channel Coding for Wireless Image Transmission",
+      "headline": "Deep Joint Source-Channel Coding for Wireless Image Transmission",
+      "datePublished": "2019",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Foundational DeepJSCC & Adaptive Architectures",
+      "description": "Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 2005
+      },
+      "url": "https://arxiv.org/abs/1809.01733",
+      "sameAs": "https://arxiv.org/abs/1809.01733",
+      "identifier": "https://doi.org/10.1109/tccn.2019.2919300",
+      "publication": "IEEE Transactions on Cognitive Communications and Networking"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-2",
+      "name": "DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback",
+      "headline": "DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback",
+      "datePublished": "2020",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Foundational DeepJSCC & Adaptive Architectures",
+      "description": "Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 612
+      },
+      "url": "https://arxiv.org/abs/1911.11174",
+      "sameAs": "https://arxiv.org/abs/1911.11174",
+      "identifier": "https://doi.org/10.1109/jsait.2020.2987203",
+      "publication": "IEEE Journal on Selected Areas in Information Theory"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-3",
+      "name": "Deep Learning for Joint Source-Channel Coding of Text",
+      "headline": "Deep Learning for Joint Source-Channel Coding of Text",
+      "datePublished": "2018",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Foundational DeepJSCC & Adaptive Architectures",
+      "description": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 553
+      },
+      "url": "https://arxiv.org/abs/1802.06832",
+      "sameAs": "https://arxiv.org/abs/1802.06832",
+      "identifier": "https://doi.org/10.1109/icassp.2018.8461983",
+      "publication": "IEEE International Conference on Acoustics Speech and Signal Processing"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-4",
+      "name": "SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding",
+      "headline": "SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Foundational DeepJSCC & Adaptive Architectures",
+      "description": "Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 358
+      },
+      "url": "https://arxiv.org/abs/2308.09361",
+      "sameAs": "https://arxiv.org/abs/2308.09361",
+      "identifier": "https://doi.org/10.1109/tccn.2024.3424842",
+      "publication": "IEEE Transactions on Cognitive Communications and Networking",
+      "codeRepository": "https://github.com/semcomm/SwinJSCC"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-5",
+      "name": "WITT: A Wireless Image Transmission Transformer for Semantic Communications",
+      "headline": "WITT: A Wireless Image Transmission Transformer for Semantic Communications",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Foundational DeepJSCC & Adaptive Architectures",
+      "description": "Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 294
+      },
+      "url": "https://arxiv.org/abs/2211.00937",
+      "sameAs": "https://arxiv.org/abs/2211.00937",
+      "identifier": "https://doi.org/10.1109/icassp49357.2023.10094735",
+      "publication": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "codeRepository": "https://github.com/KeYang8/WITT"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-6",
+      "name": "Generative Joint Source-Channel Coding for Semantic Image Transmission",
+      "headline": "Generative Joint Source-Channel Coding for Semantic Image Transmission",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Generative & Diffusion-Based JSCC",
+      "description": "Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 268
+      },
+      "url": "https://arxiv.org/abs/2211.13772",
+      "sameAs": "https://arxiv.org/abs/2211.13772",
+      "identifier": "https://doi.org/10.1109/jsac.2023.3288243",
+      "publication": "IEEE Journal on Selected Areas in Communications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-7",
+      "name": "High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models",
+      "headline": "High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Generative & Diffusion-Based JSCC",
+      "description": "Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 63
+      },
+      "url": "https://arxiv.org/abs/2309.15889",
+      "sameAs": "https://arxiv.org/abs/2309.15889",
+      "identifier": "https://doi.org/10.1109/infocomwkshps61880.2024.10620904",
+      "publication": "IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-diffusion"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-8",
+      "name": "Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel",
+      "headline": "Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Distributed, Multi-User & NOMA JSCC",
+      "description": "Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 49
+      },
+      "url": "https://arxiv.org/abs/2211.09920",
+      "sameAs": "https://arxiv.org/abs/2211.09920",
+      "identifier": "https://doi.org/10.1109/icc45041.2023.10279499",
+      "publication": "International Conference on Communications",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-noma"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-9",
+      "name": "Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information",
+      "headline": "Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Distributed, Multi-User & NOMA JSCC",
+      "description": "Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 18
+      },
+      "url": "https://arxiv.org/abs/2310.04311",
+      "sameAs": "https://arxiv.org/abs/2310.04311",
+      "identifier": "https://doi.org/10.1109/icmlcn59089.2024.10625214",
+      "publication": "IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-wz"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-10",
+      "name": "Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding",
+      "headline": "Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Distributed, Multi-User & NOMA JSCC",
+      "description": "Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 5
+      },
+      "url": "https://arxiv.org/abs/2504.03690",
+      "sameAs": "https://arxiv.org/abs/2504.03690",
+      "identifier": "https://doi.org/10.1109/twc.2026.3688951",
+      "publication": "IEEE Transactions on Wireless Communications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-11",
+      "name": "Nonlinear Transform Source-Channel Coding for Semantic Communications",
+      "headline": "Nonlinear Transform Source-Channel Coding for Semantic Communications",
+      "datePublished": "2022",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Nonlinear Transform & Digital-Modulation JSCC",
+      "description": "Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 478
+      },
+      "url": "https://arxiv.org/abs/2112.10961",
+      "sameAs": "https://arxiv.org/abs/2112.10961",
+      "identifier": "https://doi.org/10.1109/jsac.2022.3180802",
+      "publication": "IEEE Journal on Selected Areas in Communications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-12",
+      "name": "DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding",
+      "headline": "DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding",
+      "datePublished": "2022",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Nonlinear Transform & Digital-Modulation JSCC",
+      "description": "Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 203
+      },
+      "url": "https://arxiv.org/abs/2111.13042",
+      "sameAs": "https://arxiv.org/abs/2111.13042",
+      "identifier": "https://doi.org/10.1109/jsait.2022.3231042",
+      "publication": "IEEE Journal on Selected Areas in Information Theory"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-1",
+      "name": "KeYang8/WITT",
+      "codeRepository": "https://github.com/KeYang8/WITT",
+      "url": "https://github.com/KeYang8/WITT",
+      "applicationCategory": "Paper Implementations",
+      "description": "Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 215
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-2",
+      "name": "semcomm/SwinJSCC",
+      "codeRepository": "https://github.com/semcomm/SwinJSCC",
+      "url": "https://github.com/semcomm/SwinJSCC",
+      "applicationCategory": "Paper Implementations",
+      "description": "Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 213
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-3",
+      "name": "SongjieXie/Discrete-TaskOriented-JSCC",
+      "codeRepository": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
+      "url": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
+      "applicationCategory": "Paper Implementations",
+      "description": "Discrete task-oriented JSCC implementation with digital modulation constraints.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 56
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-4",
+      "name": "ipc-lab/deepjscc-noma",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-noma",
+      "url": "https://github.com/ipc-lab/deepjscc-noma",
+      "applicationCategory": "Paper Implementations",
+      "description": "Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 34
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-5",
+      "name": "ipc-lab/deepjscc-wz",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-wz",
+      "url": "https://github.com/ipc-lab/deepjscc-wz",
+      "applicationCategory": "Paper Implementations",
+      "description": "Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 26
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-6",
+      "name": "ipc-lab/deepjscc-diffusion",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-diffusion",
+      "url": "https://github.com/ipc-lab/deepjscc-diffusion",
+      "applicationCategory": "Paper Implementations",
+      "description": "Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 16
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-7",
+      "name": "NVlabs/sionna",
+      "codeRepository": "https://github.com/NVlabs/sionna",
+      "url": "https://github.com/NVlabs/sionna",
+      "applicationCategory": "Simulation Toolkits & Frameworks",
+      "description": "GPU-accelerated open-source library for physical-layer wireless communication research.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1751
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-8",
+      "name": "ipc-lab/kaira",
+      "codeRepository": "https://github.com/ipc-lab/kaira",
+      "url": "https://github.com/ipc-lab/kaira",
+      "applicationCategory": "Simulation Toolkits & Frameworks",
+      "description": "PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 63
+      }
+    }
+  ]
+}

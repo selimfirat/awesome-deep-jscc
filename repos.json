@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "KeYang8/WITT",
+    "url": "https://github.com/KeYang8/WITT",
+    "stars": 215,
+    "stars_human": "215",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2211.00937",
+    "paper_name": "WITT",
+    "paper_url": "https://arxiv.org/abs/2211.00937",
+    "description": "Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission."
+  },
+  {
+    "slug": "semcomm/SwinJSCC",
+    "url": "https://github.com/semcomm/SwinJSCC",
+    "stars": 213,
+    "stars_human": "213",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2308.09361",
+    "paper_name": "SwinJSCC",
+    "paper_url": "https://arxiv.org/abs/2308.09361",
+    "description": "Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC."
+  },
+  {
+    "slug": "SongjieXie/Discrete-TaskOriented-JSCC",
+    "url": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
+    "stars": 56,
+    "stars_human": "56",
+    "category": "Paper Implementations",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Discrete task-oriented JSCC implementation with digital modulation constraints."
+  },
+  {
+    "slug": "ipc-lab/deepjscc-noma",
+    "url": "https://github.com/ipc-lab/deepjscc-noma",
+    "stars": 34,
+    "stars_human": "34",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2211.09920",
+    "paper_name": "MAC-DeepJSCC",
+    "paper_url": "https://arxiv.org/abs/2211.09920",
+    "description": "Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding."
+  },
+  {
+    "slug": "ipc-lab/deepjscc-wz",
+    "url": "https://github.com/ipc-lab/deepjscc-wz",
+    "stars": 26,
+    "stars_human": "26",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2310.04311",
+    "paper_name": "DeepJSCC-WZ",
+    "paper_url": "https://arxiv.org/abs/2310.04311",
+    "description": "Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding."
+  },
+  {
+    "slug": "ipc-lab/deepjscc-diffusion",
+    "url": "https://github.com/ipc-lab/deepjscc-diffusion",
+    "stars": 16,
+    "stars_human": "16",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2309.15889",
+    "paper_name": "Diffusion-JSCC",
+    "paper_url": "https://arxiv.org/abs/2309.15889",
+    "description": "Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios."
+  },
+  {
+    "slug": "NVlabs/sionna",
+    "url": "https://github.com/NVlabs/sionna",
+    "stars": 1751,
+    "stars_human": "1.8k",
+    "category": "Simulation Toolkits & Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "GPU-accelerated open-source library for physical-layer wireless communication research."
+  },
+  {
+    "slug": "ipc-lab/kaira",
+    "url": "https://github.com/ipc-lab/kaira",
+    "stars": 63,
+    "stars_human": "63",
+    "category": "Simulation Toolkits & Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding."
+  }
+]
