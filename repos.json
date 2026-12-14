@@ -19,7 +19,7 @@
     "paper_key": "arxiv:2308.09361",
     "paper_name": "SwinJSCC",
     "paper_url": "https://arxiv.org/abs/2308.09361",
-    "description": "Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC."
+    "description": "Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC."
   },
   {
     "slug": "wsxtyrdd/NTSCC_JSAC22",
@@ -41,7 +41,7 @@
     "paper_key": "arxiv:2209.10382",
     "paper_name": "DT-JSCC",
     "paper_url": "https://arxiv.org/abs/2209.10382",
-    "description": "Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels."
+    "description": "Discrete task-oriented JSCC implementation with digital modulation constraints."
   },
   {
     "slug": "ipc-lab/deepjscc-noma",
@@ -52,7 +52,7 @@
     "paper_key": "arxiv:2211.09920",
     "paper_name": "MAC-DeepJSCC",
     "paper_url": "https://arxiv.org/abs/2211.09920",
-    "description": "Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding."
+    "description": "Official implementation of Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel."
   },
   {
     "slug": "ipc-lab/deepjscc-wz",
@@ -63,7 +63,7 @@
     "paper_key": "arxiv:2310.04311",
     "paper_name": "DeepJSCC-WZ",
     "paper_url": "https://arxiv.org/abs/2310.04311",
-    "description": "Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding."
+    "description": "Official implementation of Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information."
   },
   {
     "slug": "ipc-lab/deepjscc-diffusion",
@@ -74,7 +74,7 @@
     "paper_key": "arxiv:2309.15889",
     "paper_name": "Diffusion-JSCC",
     "paper_url": "https://arxiv.org/abs/2309.15889",
-    "description": "Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios."
+    "description": "Official implementation of High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models."
   },
   {
     "slug": "ipc-lab/deepJSCC-feedback",
@@ -85,7 +85,7 @@
     "paper_key": "arxiv:1911.11174",
     "paper_name": "DeepJSCC-f",
     "paper_url": "https://arxiv.org/abs/1911.11174",
-    "description": "Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction."
+    "description": "Official implementation of DeepJSCC-f for wireless image transmission with channel feedback."
   },
   {
     "slug": "vale817/DeepJSCC",
@@ -107,7 +107,7 @@
     "paper_key": "arxiv:2504.03690",
     "paper_name": "NOMA-JSCC",
     "paper_url": "https://arxiv.org/abs/2504.03690",
-    "description": "Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel."
+    "description": "Official code for Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding (IEEE TWC 2026)."
   },
   {
     "slug": "hypnopump/jscc_tensorflow",

@@ -399,7 +399,7 @@
       "codeRepository": "https://github.com/semcomm/SwinJSCC",
       "url": "https://github.com/semcomm/SwinJSCC",
       "applicationCategory": "Paper Implementations",
-      "description": "Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.",
+      "description": "Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -427,7 +427,7 @@
       "codeRepository": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
       "url": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
       "applicationCategory": "Paper Implementations",
-      "description": "Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.",
+      "description": "Discrete task-oriented JSCC implementation with digital modulation constraints.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -441,7 +441,7 @@
       "codeRepository": "https://github.com/ipc-lab/deepjscc-noma",
       "url": "https://github.com/ipc-lab/deepjscc-noma",
       "applicationCategory": "Paper Implementations",
-      "description": "Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.",
+      "description": "Official implementation of Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -455,7 +455,7 @@
       "codeRepository": "https://github.com/ipc-lab/deepjscc-wz",
       "url": "https://github.com/ipc-lab/deepjscc-wz",
       "applicationCategory": "Paper Implementations",
-      "description": "Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.",
+      "description": "Official implementation of Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -469,7 +469,7 @@
       "codeRepository": "https://github.com/ipc-lab/deepjscc-diffusion",
       "url": "https://github.com/ipc-lab/deepjscc-diffusion",
       "applicationCategory": "Paper Implementations",
-      "description": "Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.",
+      "description": "Official implementation of High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -483,7 +483,7 @@
       "codeRepository": "https://github.com/ipc-lab/deepJSCC-feedback",
       "url": "https://github.com/ipc-lab/deepJSCC-feedback",
       "applicationCategory": "Paper Implementations",
-      "description": "Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.",
+      "description": "Official implementation of DeepJSCC-f for wireless image transmission with channel feedback.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -511,7 +511,7 @@
       "codeRepository": "https://github.com/ipc-lab/deepjscc-pnoma",
       "url": "https://github.com/ipc-lab/deepjscc-pnoma",
       "applicationCategory": "Paper Implementations",
-      "description": "Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.",
+      "description": "Official code for Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding (IEEE TWC 2026).",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",

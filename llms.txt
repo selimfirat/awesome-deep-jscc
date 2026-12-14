@@ -41,14 +41,14 @@ Inclusion criteria:
 
 - [NVlabs/sionna](https://github.com/NVlabs/sionna) (1751 stars, Simulation Toolkits & Frameworks): GPU-accelerated open-source library for physical-layer wireless communication research.
 - [KeYang8/WITT](https://github.com/KeYang8/WITT) (215 stars, Paper Implementations): Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
-- [semcomm/SwinJSCC](https://github.com/semcomm/SwinJSCC) (213 stars, Paper Implementations): Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.
+- [semcomm/SwinJSCC](https://github.com/semcomm/SwinJSCC) (213 stars, Paper Implementations): Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.
 - [wsxtyrdd/NTSCC_JSAC22](https://github.com/wsxtyrdd/NTSCC_JSAC22) (110 stars, Paper Implementations): Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding.
-- [SongjieXie/Discrete-TaskOriented-JSCC](https://github.com/SongjieXie/Discrete-TaskOriented-JSCC) (56 stars, Paper Implementations): Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.
-- [ipc-lab/deepjscc-noma](https://github.com/ipc-lab/deepjscc-noma) (34 stars, Paper Implementations): Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.
-- [ipc-lab/deepjscc-wz](https://github.com/ipc-lab/deepjscc-wz) (26 stars, Paper Implementations): Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.
-- [ipc-lab/deepjscc-diffusion](https://github.com/ipc-lab/deepjscc-diffusion) (16 stars, Paper Implementations): Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.
-- [ipc-lab/deepJSCC-feedback](https://github.com/ipc-lab/deepJSCC-feedback) (15 stars, Paper Implementations): Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.
+- [SongjieXie/Discrete-TaskOriented-JSCC](https://github.com/SongjieXie/Discrete-TaskOriented-JSCC) (56 stars, Paper Implementations): Discrete task-oriented JSCC implementation with digital modulation constraints.
+- [ipc-lab/deepjscc-noma](https://github.com/ipc-lab/deepjscc-noma) (34 stars, Paper Implementations): Official implementation of Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel.
+- [ipc-lab/deepjscc-wz](https://github.com/ipc-lab/deepjscc-wz) (26 stars, Paper Implementations): Official implementation of Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information.
+- [ipc-lab/deepjscc-diffusion](https://github.com/ipc-lab/deepjscc-diffusion) (16 stars, Paper Implementations): Official implementation of High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models.
+- [ipc-lab/deepJSCC-feedback](https://github.com/ipc-lab/deepJSCC-feedback) (15 stars, Paper Implementations): Official implementation of DeepJSCC-f for wireless image transmission with channel feedback.
 
 ## Key Questions
 
