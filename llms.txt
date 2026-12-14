@@ -52,8 +52,8 @@ Inclusion criteria:
 
 ## Related Lists
 
-- [Awesome Neural Channel Coding](https://github.com/selimfirat/awesome-neural-channel-coding): Curated papers and open-source implementations on neural decoders, error correction code transformers, and learned channel codes.
-- [Awesome Over-the-Air Computation](https://github.com/selimfirat/awesome-over-the-air-computation): Curated papers and code on AirComp, over-the-air federated learning, edge inference, and wireless waveform superposition.
+- [Awesome Neural Channel Coding](https://github.com/selimfirat/awesome-neural-channel-coding): Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
+- [Awesome Over-the-Air Computation](https://github.com/selimfirat/awesome-over-the-air-computation): Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI.
 
 ## Key Questions
 
