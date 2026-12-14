@@ -55,6 +55,17 @@
     "description": "Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios."
   },
   {
+    "slug": "MauroZMJ/SGDJSCC",
+    "url": "https://github.com/MauroZMJ/SGDJSCC",
+    "stars": 51,
+    "stars_human": "51",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2501.01138",
+    "paper_name": "Semantics-Guided Diffusion JSCC",
+    "paper_url": "https://arxiv.org/abs/2501.01138",
+    "description": "Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity."
+  },
+  {
     "slug": "aprilbian/ST_JSCC",
     "url": "https://github.com/aprilbian/ST_JSCC",
     "stars": 49,
@@ -152,6 +163,17 @@
     "paper_name": "Text-JSCC",
     "paper_url": "https://arxiv.org/abs/1802.06832",
     "description": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels."
+  },
+  {
+    "slug": "Ludan-daye/CSontrans",
+    "url": "https://github.com/Ludan-daye/CSontrans",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2502.16468",
+    "paper_name": "Generative & DeepJSCC Survey",
+    "paper_url": "https://arxiv.org/abs/2502.16468",
+    "description": "Surveys DeepJSCC, generative semantic communication, and task-oriented wireless transceiver architectures for 6G networks."
   },
   {
     "slug": "pyInvenio/generativejscc",

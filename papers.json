@@ -170,6 +170,32 @@
     "is_core_seed": true
   },
   {
+    "key": "arxiv:2502.16468",
+    "short_name": "Generative & DeepJSCC Survey",
+    "title": "A Contemporary Survey on Semantic Communications: Theory of Mind, Generative AI, and Deep Joint Source-Channel Coding",
+    "authors": [
+      "Loc X. Nguyen",
+      "Avi Deb Raha",
+      "Pyae Sone Aung",
+      "Dusit Tao Niyato",
+      "Zhu Han",
+      "Choong Seon Hong"
+    ],
+    "year": 2025,
+    "citations": 105,
+    "citations_per_year": 52.5,
+    "venue": "IEEE Communications Surveys & Tutorials",
+    "arxiv_id": "2502.16468",
+    "doi": "10.1109/comst.2025.3616973",
+    "url": "https://arxiv.org/abs/2502.16468",
+    "pdf_url": "https://arxiv.org/pdf/2502.16468",
+    "code_url": "https://github.com/Ludan-daye/CSontrans",
+    "category": "Foundational DeepJSCC & Adaptive Architectures",
+    "summary": "Surveys DeepJSCC, generative semantic communication, and task-oriented wireless transceiver architectures for 6G networks.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:2211.13772",
     "short_name": "Generative-JSCC",
     "title": "Generative Joint Source-Channel Coding for Semantic Image Transmission",
@@ -247,6 +273,32 @@
     "is_core_seed": true
   },
   {
+    "key": "arxiv:2501.01138",
+    "short_name": "Semantics-Guided Diffusion JSCC",
+    "title": "Semantics-Guided Diffusion for Deep Joint Source-Channel Coding in Wireless Image Transmission",
+    "authors": [
+      "Maojun Zhang",
+      "Haotian Wu",
+      "Guangxu Zhu",
+      "Richeng Jin",
+      "Xiaoming Chen",
+      "Denız Gündüz"
+    ],
+    "year": 2025,
+    "citations": 57,
+    "citations_per_year": 28.5,
+    "venue": "IEEE Transactions on Wireless Communications",
+    "arxiv_id": "2501.01138",
+    "doi": "10.1109/twc.2025.3591456",
+    "url": "https://arxiv.org/abs/2501.01138",
+    "pdf_url": "https://arxiv.org/pdf/2501.01138",
+    "code_url": "https://github.com/MauroZMJ/SGDJSCC",
+    "category": "Generative & Diffusion-Based JSCC",
+    "summary": "Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:2404.17736",
     "short_name": "DiffJSCC",
     "title": "Diffusion-Aided Joint Source Channel Coding for High Realism Wireless Image Transmission",
@@ -292,6 +344,31 @@
     "summary": "Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.",
     "date_added": "2026-12-14",
     "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2403.10613",
+    "short_name": "Process-and-Forward Relay JSCC",
+    "title": "Process-and-Forward: Deep Joint Source-Channel Coding Over Cooperative Relay Networks",
+    "authors": [
+      "Chenghong Bian",
+      "Yulin Shao",
+      "Haotian Wu",
+      "Emre Özfatura",
+      "Denız Gündüz"
+    ],
+    "year": 2025,
+    "citations": 36,
+    "citations_per_year": 18.0,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": "2403.10613",
+    "doi": "10.1109/jsac.2025.3531579",
+    "url": "https://arxiv.org/abs/2403.10613",
+    "pdf_url": "https://arxiv.org/pdf/2403.10613",
+    "code_url": "",
+    "category": "Distributed, Multi-User & NOMA JSCC",
+    "summary": "Extends DeepJSCC to half-duplex cooperative relay channels by jointly optimizing neural relay processing and destination decoding.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
   },
   {
     "key": "arxiv:2310.04311",
