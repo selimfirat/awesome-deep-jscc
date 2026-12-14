@@ -44,6 +44,28 @@
     "description": "Discrete task-oriented JSCC implementation with digital modulation constraints."
   },
   {
+    "slug": "mingyuyng/DiffJSCC",
+    "url": "https://github.com/mingyuyng/DiffJSCC",
+    "stars": 53,
+    "stars_human": "53",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2404.17736",
+    "paper_name": "DiffJSCC",
+    "paper_url": "https://arxiv.org/abs/2404.17736",
+    "description": "Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios."
+  },
+  {
+    "slug": "aprilbian/ST_JSCC",
+    "url": "https://github.com/aprilbian/ST_JSCC",
+    "stars": 49,
+    "stars_human": "49",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2309.00470",
+    "paper_name": "DeepJSCC-MIMO",
+    "paper_url": "https://arxiv.org/abs/2309.00470",
+    "description": "Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding."
+  },
+  {
     "slug": "ipc-lab/deepjscc-noma",
     "url": "https://github.com/ipc-lab/deepjscc-noma",
     "stars": 34,
@@ -108,6 +130,17 @@
     "paper_name": "NOMA-JSCC",
     "paper_url": "https://arxiv.org/abs/2504.03690",
     "description": "Official code for Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding (IEEE TWC 2026)."
+  },
+  {
+    "slug": "computationelewetenschapsgroep/genai-telecom",
+    "url": "https://github.com/computationelewetenschapsgroep/genai-telecom",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2309.08895",
+    "paper_name": "CDDM",
+    "paper_url": "https://arxiv.org/abs/2309.08895",
+    "description": "Inserts a channel-noise-aware denoising diffusion module after Rayleigh and AWGN equalization to clean received JSCC latent representations."
   },
   {
     "slug": "hypnopump/jscc_tensorflow",
