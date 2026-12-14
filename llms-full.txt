@@ -1,8 +1,8 @@
 # Awesome DeepJSCC (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-deep-jscc
-Last Updated: 2026-12-13
-Counts: 12 papers, 8 open-source repositories
+Last Updated: 2026-12-14
+Counts: 12 papers, 14 open-source repositories
 Topics: deep-jscc, joint-source-channel-coding, semantic-communication, wireless-communications, diffusion-models, noma, kaira, swinjscc, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications.
@@ -13,18 +13,21 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Year: 2019 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 2005 | arXiv: 1809.01733 | DOI: 10.1109/tccn.2019.2919300
 - Paper URL: https://arxiv.org/abs/1809.01733
 - PDF URL: https://arxiv.org/pdf/1809.01733
+- Code URL: https://github.com/vale817/DeepJSCC
 - Summary: Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
 
 ### DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback
 - Year: 2020 | Venue: IEEE Journal on Selected Areas in Information Theory | Citations: 612 | arXiv: 1911.11174 | DOI: 10.1109/jsait.2020.2987203
 - Paper URL: https://arxiv.org/abs/1911.11174
 - PDF URL: https://arxiv.org/pdf/1911.11174
+- Code URL: https://github.com/ipc-lab/deepJSCC-feedback
 - Summary: Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.
 
 ### Deep Learning for Joint Source-Channel Coding of Text
 - Year: 2018 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 553 | arXiv: 1802.06832 | DOI: 10.1109/icassp.2018.8461983
 - Paper URL: https://arxiv.org/abs/1802.06832
 - PDF URL: https://arxiv.org/pdf/1802.06832
+- Code URL: https://github.com/hypnopump/jscc_tensorflow
 - Summary: Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.
 
 ### SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding
@@ -47,6 +50,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Year: 2023 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 268 | arXiv: 2211.13772 | DOI: 10.1109/jsac.2023.3288243
 - Paper URL: https://arxiv.org/abs/2211.13772
 - PDF URL: https://arxiv.org/pdf/2211.13772
+- Code URL: https://github.com/pyInvenio/generativejscc
 - Summary: Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.
 
 ### High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models
@@ -76,6 +80,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Year: 2026 | Venue: IEEE Transactions on Wireless Communications | Citations: 5 | arXiv: 2504.03690 | DOI: 10.1109/twc.2026.3688951
 - Paper URL: https://arxiv.org/abs/2504.03690
 - PDF URL: https://arxiv.org/pdf/2504.03690
+- Code URL: https://github.com/ipc-lab/deepjscc-pnoma
 - Summary: Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.
 
 ## Nonlinear Transform & Digital-Modulation JSCC
@@ -84,6 +89,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Year: 2022 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 478 | arXiv: 2112.10961 | DOI: 10.1109/jsac.2022.3180802
 - Paper URL: https://arxiv.org/abs/2112.10961
 - PDF URL: https://arxiv.org/pdf/2112.10961
+- Code URL: https://github.com/wsxtyrdd/NTSCC_JSAC22
 - Summary: Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
 
 ### DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding
@@ -97,11 +103,17 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - NVlabs/sionna (NVlabs/sionna) | Stars: 1751 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated open-source library for physical-layer wireless communication research.
 - KeYang8/WITT (KeYang8/WITT) | Stars: 215 | Category: Paper Implementations | URL: https://github.com/KeYang8/WITT | Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
 - semcomm/SwinJSCC (semcomm/SwinJSCC) | Stars: 213 | Category: Paper Implementations | URL: https://github.com/semcomm/SwinJSCC | Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.
+- wsxtyrdd/NTSCC_JSAC22 (wsxtyrdd/NTSCC_JSAC22) | Stars: 110 | Category: Paper Implementations | URL: https://github.com/wsxtyrdd/NTSCC_JSAC22 | Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
 - ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding.
 - SongjieXie/Discrete-TaskOriented-JSCC (SongjieXie/Discrete-TaskOriented-JSCC) | Stars: 56 | Category: Paper Implementations | URL: https://github.com/SongjieXie/Discrete-TaskOriented-JSCC | Discrete task-oriented JSCC implementation with digital modulation constraints.
 - ipc-lab/deepjscc-noma (ipc-lab/deepjscc-noma) | Stars: 34 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-noma | Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.
 - ipc-lab/deepjscc-wz (ipc-lab/deepjscc-wz) | Stars: 26 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-wz | Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.
 - ipc-lab/deepjscc-diffusion (ipc-lab/deepjscc-diffusion) | Stars: 16 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-diffusion | Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.
+- ipc-lab/deepJSCC-feedback (ipc-lab/deepJSCC-feedback) | Stars: 15 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepJSCC-feedback | Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.
+- vale817/DeepJSCC (vale817/DeepJSCC) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/vale817/DeepJSCC | Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
+- ipc-lab/deepjscc-pnoma (ipc-lab/deepjscc-pnoma) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-pnoma | Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.
+- hypnopump/jscc_tensorflow (hypnopump/jscc_tensorflow) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/hypnopump/jscc_tensorflow | Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.
+- pyInvenio/generativejscc (pyInvenio/generativejscc) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/pyInvenio/generativejscc | Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.
 
 ## Datasets & Benchmarks
 

@@ -15,7 +15,7 @@
     "doi": "10.1109/tccn.2019.2919300",
     "url": "https://arxiv.org/abs/1809.01733",
     "pdf_url": "https://arxiv.org/pdf/1809.01733",
-    "code_url": "",
+    "code_url": "https://github.com/vale817/DeepJSCC",
     "category": "Foundational DeepJSCC & Adaptive Architectures",
     "summary": "Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.",
     "is_core_seed": true
@@ -35,7 +35,7 @@
     "doi": "10.1109/jsait.2020.2987203",
     "url": "https://arxiv.org/abs/1911.11174",
     "pdf_url": "https://arxiv.org/pdf/1911.11174",
-    "code_url": "",
+    "code_url": "https://github.com/ipc-lab/deepJSCC-feedback",
     "category": "Foundational DeepJSCC & Adaptive Architectures",
     "summary": "Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.",
     "is_core_seed": true
@@ -56,7 +56,7 @@
     "doi": "10.1109/icassp.2018.8461983",
     "url": "https://arxiv.org/abs/1802.06832",
     "pdf_url": "https://arxiv.org/pdf/1802.06832",
-    "code_url": "",
+    "code_url": "https://github.com/hypnopump/jscc_tensorflow",
     "category": "Foundational DeepJSCC & Adaptive Architectures",
     "summary": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.",
     "is_core_seed": true
@@ -126,7 +126,7 @@
     "doi": "10.1109/jsac.2023.3288243",
     "url": "https://arxiv.org/abs/2211.13772",
     "pdf_url": "https://arxiv.org/pdf/2211.13772",
-    "code_url": "",
+    "code_url": "https://github.com/pyInvenio/generativejscc",
     "category": "Generative & Diffusion-Based JSCC",
     "summary": "Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.",
     "is_core_seed": true
@@ -214,7 +214,7 @@
     "doi": "10.1109/twc.2026.3688951",
     "url": "https://arxiv.org/abs/2504.03690",
     "pdf_url": "https://arxiv.org/pdf/2504.03690",
-    "code_url": "",
+    "code_url": "https://github.com/ipc-lab/deepjscc-pnoma",
     "category": "Distributed, Multi-User & NOMA JSCC",
     "summary": "Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.",
     "is_core_seed": true
@@ -239,7 +239,7 @@
     "doi": "10.1109/jsac.2022.3180802",
     "url": "https://arxiv.org/abs/2112.10961",
     "pdf_url": "https://arxiv.org/pdf/2112.10961",
-    "code_url": "",
+    "code_url": "https://github.com/wsxtyrdd/NTSCC_JSAC22",
     "category": "Nonlinear Transform & Digital-Modulation JSCC",
     "summary": "Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.",
     "is_core_seed": true

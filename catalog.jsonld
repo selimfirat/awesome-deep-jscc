@@ -7,7 +7,7 @@
       "name": "Awesome DeepJSCC",
       "description": "Curated, weekly-updated list of papers and open-source repos on Deep Joint Source-Channel Coding (DeepJSCC, SwinJSCC, NTSCC, Diffusion JSCC, Distributed/NOMA JSCC, Kaira).",
       "url": "https://github.com/selimfirat/awesome-deep-jscc",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "deep-jscc",
@@ -112,7 +112,8 @@
       "url": "https://arxiv.org/abs/1809.01733",
       "sameAs": "https://arxiv.org/abs/1809.01733",
       "identifier": "https://doi.org/10.1109/tccn.2019.2919300",
-      "publication": "IEEE Transactions on Cognitive Communications and Networking"
+      "publication": "IEEE Transactions on Cognitive Communications and Networking",
+      "codeRepository": "https://github.com/vale817/DeepJSCC"
     },
     {
       "@type": "ScholarlyArticle",
@@ -133,7 +134,8 @@
       "url": "https://arxiv.org/abs/1911.11174",
       "sameAs": "https://arxiv.org/abs/1911.11174",
       "identifier": "https://doi.org/10.1109/jsait.2020.2987203",
-      "publication": "IEEE Journal on Selected Areas in Information Theory"
+      "publication": "IEEE Journal on Selected Areas in Information Theory",
+      "codeRepository": "https://github.com/ipc-lab/deepJSCC-feedback"
     },
     {
       "@type": "ScholarlyArticle",
@@ -154,7 +156,8 @@
       "url": "https://arxiv.org/abs/1802.06832",
       "sameAs": "https://arxiv.org/abs/1802.06832",
       "identifier": "https://doi.org/10.1109/icassp.2018.8461983",
-      "publication": "IEEE International Conference on Acoustics Speech and Signal Processing"
+      "publication": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "codeRepository": "https://github.com/hypnopump/jscc_tensorflow"
     },
     {
       "@type": "ScholarlyArticle",
@@ -219,7 +222,8 @@
       "url": "https://arxiv.org/abs/2211.13772",
       "sameAs": "https://arxiv.org/abs/2211.13772",
       "identifier": "https://doi.org/10.1109/jsac.2023.3288243",
-      "publication": "IEEE Journal on Selected Areas in Communications"
+      "publication": "IEEE Journal on Selected Areas in Communications",
+      "codeRepository": "https://github.com/pyInvenio/generativejscc"
     },
     {
       "@type": "ScholarlyArticle",
@@ -306,7 +310,8 @@
       "url": "https://arxiv.org/abs/2504.03690",
       "sameAs": "https://arxiv.org/abs/2504.03690",
       "identifier": "https://doi.org/10.1109/twc.2026.3688951",
-      "publication": "IEEE Transactions on Wireless Communications"
+      "publication": "IEEE Transactions on Wireless Communications",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-pnoma"
     },
     {
       "@type": "ScholarlyArticle",
@@ -327,7 +332,8 @@
       "url": "https://arxiv.org/abs/2112.10961",
       "sameAs": "https://arxiv.org/abs/2112.10961",
       "identifier": "https://doi.org/10.1109/jsac.2022.3180802",
-      "publication": "IEEE Journal on Selected Areas in Communications"
+      "publication": "IEEE Journal on Selected Areas in Communications",
+      "codeRepository": "https://github.com/wsxtyrdd/NTSCC_JSAC22"
     },
     {
       "@type": "ScholarlyArticle",
@@ -381,6 +387,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-3",
+      "name": "wsxtyrdd/NTSCC_JSAC22",
+      "codeRepository": "https://github.com/wsxtyrdd/NTSCC_JSAC22",
+      "url": "https://github.com/wsxtyrdd/NTSCC_JSAC22",
+      "applicationCategory": "Paper Implementations",
+      "description": "Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 110
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-4",
       "name": "SongjieXie/Discrete-TaskOriented-JSCC",
       "codeRepository": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
       "url": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
@@ -394,7 +414,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-4",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-5",
       "name": "ipc-lab/deepjscc-noma",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-noma",
       "url": "https://github.com/ipc-lab/deepjscc-noma",
@@ -408,7 +428,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-5",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-6",
       "name": "ipc-lab/deepjscc-wz",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-wz",
       "url": "https://github.com/ipc-lab/deepjscc-wz",
@@ -422,7 +442,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-6",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-7",
       "name": "ipc-lab/deepjscc-diffusion",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-diffusion",
       "url": "https://github.com/ipc-lab/deepjscc-diffusion",
@@ -436,7 +456,77 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-7",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-8",
+      "name": "ipc-lab/deepJSCC-feedback",
+      "codeRepository": "https://github.com/ipc-lab/deepJSCC-feedback",
+      "url": "https://github.com/ipc-lab/deepJSCC-feedback",
+      "applicationCategory": "Paper Implementations",
+      "description": "Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 15
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-9",
+      "name": "vale817/DeepJSCC",
+      "codeRepository": "https://github.com/vale817/DeepJSCC",
+      "url": "https://github.com/vale817/DeepJSCC",
+      "applicationCategory": "Paper Implementations",
+      "description": "Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-10",
+      "name": "ipc-lab/deepjscc-pnoma",
+      "codeRepository": "https://github.com/ipc-lab/deepjscc-pnoma",
+      "url": "https://github.com/ipc-lab/deepjscc-pnoma",
+      "applicationCategory": "Paper Implementations",
+      "description": "Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-11",
+      "name": "hypnopump/jscc_tensorflow",
+      "codeRepository": "https://github.com/hypnopump/jscc_tensorflow",
+      "url": "https://github.com/hypnopump/jscc_tensorflow",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 0
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-12",
+      "name": "pyInvenio/generativejscc",
+      "codeRepository": "https://github.com/pyInvenio/generativejscc",
+      "url": "https://github.com/pyInvenio/generativejscc",
+      "applicationCategory": "Paper Implementations",
+      "description": "Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 0
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-13",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -450,7 +540,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-8",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-14",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",

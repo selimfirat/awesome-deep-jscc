@@ -22,6 +22,17 @@
     "description": "Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC."
   },
   {
+    "slug": "wsxtyrdd/NTSCC_JSAC22",
+    "url": "https://github.com/wsxtyrdd/NTSCC_JSAC22",
+    "stars": 110,
+    "stars_human": "110",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2112.10961",
+    "paper_name": "NTSCC",
+    "paper_url": "https://arxiv.org/abs/2112.10961",
+    "description": "Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions."
+  },
+  {
     "slug": "SongjieXie/Discrete-TaskOriented-JSCC",
     "url": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
     "stars": 56,
@@ -64,6 +75,61 @@
     "paper_name": "Diffusion-JSCC",
     "paper_url": "https://arxiv.org/abs/2309.15889",
     "description": "Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios."
+  },
+  {
+    "slug": "ipc-lab/deepJSCC-feedback",
+    "url": "https://github.com/ipc-lab/deepJSCC-feedback",
+    "stars": 15,
+    "stars_human": "15",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1911.11174",
+    "paper_name": "DeepJSCC-f",
+    "paper_url": "https://arxiv.org/abs/1911.11174",
+    "description": "Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction."
+  },
+  {
+    "slug": "vale817/DeepJSCC",
+    "url": "https://github.com/vale817/DeepJSCC",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1809.01733",
+    "paper_name": "DeepJSCC",
+    "paper_url": "https://arxiv.org/abs/1809.01733",
+    "description": "Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes."
+  },
+  {
+    "slug": "ipc-lab/deepjscc-pnoma",
+    "url": "https://github.com/ipc-lab/deepjscc-pnoma",
+    "stars": 1,
+    "stars_human": "1",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2504.03690",
+    "paper_name": "NOMA-JSCC",
+    "paper_url": "https://arxiv.org/abs/2504.03690",
+    "description": "Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel."
+  },
+  {
+    "slug": "hypnopump/jscc_tensorflow",
+    "url": "https://github.com/hypnopump/jscc_tensorflow",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1802.06832",
+    "paper_name": "Text-JSCC",
+    "paper_url": "https://arxiv.org/abs/1802.06832",
+    "description": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels."
+  },
+  {
+    "slug": "pyInvenio/generativejscc",
+    "url": "https://github.com/pyInvenio/generativejscc",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2211.13772",
+    "paper_name": "Generative-JSCC",
+    "paper_url": "https://arxiv.org/abs/2211.13772",
+    "description": "Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise."
   },
   {
     "slug": "NVlabs/sionna",
