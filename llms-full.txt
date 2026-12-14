@@ -10,7 +10,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 ## Foundational DeepJSCC & Adaptive Architectures
 
 ### Deep Joint Source-Channel Coding for Wireless Image Transmission
-- Year: 2019 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 2005 | arXiv: 1809.01733 | DOI: 10.1109/tccn.2019.2919300 | Added: 2026-12-14
+- Year: 2019 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 2009 | arXiv: 1809.01733 | DOI: 10.1109/tccn.2019.2919300 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/tccn.2019.2919300
 - PDF URL: https://arxiv.org/pdf/1809.01733
 - Code URL: https://github.com/vale817/DeepJSCC
@@ -31,7 +31,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Summary: Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.
 
 ### SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding
-- Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 358 | arXiv: 2308.09361 | DOI: 10.1109/tccn.2024.3424842 | Added: 2026-12-14
+- Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 360 | arXiv: 2308.09361 | DOI: 10.1109/tccn.2024.3424842 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/tccn.2024.3424842
 - PDF URL: https://arxiv.org/pdf/2308.09361
 - Code URL: https://github.com/semcomm/SwinJSCC
@@ -52,7 +52,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Summary: Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding.
 
 ### Joint Source–Channel Coding: Fundamentals and Recent Progress in Practical Designs
-- Year: 2024 | Venue: Proceedings of the IEEE | Citations: 135 | arXiv: 2409.17557 | DOI: 10.1109/jproc.2024.3477331 | Added: 2026-12-14
+- Year: 2024 | Venue: Proceedings of the IEEE | Citations: 136 | arXiv: 2409.17557 | DOI: 10.1109/jproc.2024.3477331 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jproc.2024.3477331
 - PDF URL: https://arxiv.org/pdf/2409.17557
 - Summary: Reviews information-theoretic foundations and neural architectures for practical deep joint source-channel coding across modalities.
@@ -88,7 +88,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Summary: Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.
 
 ### Semantics-Guided Diffusion for Deep Joint Source-Channel Coding in Wireless Image Transmission
-- Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 57 | arXiv: 2501.01138 | DOI: 10.1109/twc.2025.3591456 | Added: 2026-12-14
+- Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 58 | arXiv: 2501.01138 | DOI: 10.1109/twc.2025.3591456 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/twc.2025.3591456
 - PDF URL: https://arxiv.org/pdf/2501.01138
 - Code URL: https://github.com/MauroZMJ/SGDJSCC
@@ -168,11 +168,11 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 
 - NVlabs/sionna (NVlabs/sionna) | Stars: 1752 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated open-source library for physical-layer wireless communication research.
 - KeYang8/WITT (KeYang8/WITT) | Stars: 215 | Category: Paper Implementations | URL: https://github.com/KeYang8/WITT | Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
-- semcomm/SwinJSCC (semcomm/SwinJSCC) | Stars: 213 | Category: Paper Implementations | URL: https://github.com/semcomm/SwinJSCC | Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.
+- semcomm/SwinJSCC (semcomm/SwinJSCC) | Stars: 214 | Category: Paper Implementations | URL: https://github.com/semcomm/SwinJSCC | Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.
 - wsxtyrdd/NTSCC_JSAC22 (wsxtyrdd/NTSCC_JSAC22) | Stars: 110 | Category: Paper Implementations | URL: https://github.com/wsxtyrdd/NTSCC_JSAC22 | Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
-- ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding.
+- ipc-lab/kaira (ipc-lab/kaira) | Stars: 64 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding.
 - SongjieXie/Discrete-TaskOriented-JSCC (SongjieXie/Discrete-TaskOriented-JSCC) | Stars: 56 | Category: Paper Implementations | URL: https://github.com/SongjieXie/Discrete-TaskOriented-JSCC | Discrete task-oriented JSCC implementation with digital modulation constraints.
-- mingyuyng/DiffJSCC (mingyuyng/DiffJSCC) | Stars: 53 | Category: Paper Implementations | URL: https://github.com/mingyuyng/DiffJSCC | Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios.
+- mingyuyng/DiffJSCC (mingyuyng/DiffJSCC) | Stars: 54 | Category: Paper Implementations | URL: https://github.com/mingyuyng/DiffJSCC | Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios.
 - MauroZMJ/SGDJSCC (MauroZMJ/SGDJSCC) | Stars: 51 | Category: Paper Implementations | URL: https://github.com/MauroZMJ/SGDJSCC | Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity.
 - aprilbian/ST_JSCC (aprilbian/ST_JSCC) | Stars: 49 | Category: Paper Implementations | URL: https://github.com/aprilbian/ST_JSCC | Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding.
 - ipc-lab/deepjscc-noma (ipc-lab/deepjscc-noma) | Stars: 34 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-noma | Official implementation of Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel.

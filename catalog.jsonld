@@ -107,7 +107,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 2005
+        "userInteractionCount": 2009
       },
       "url": "https://doi.org/10.1109/tccn.2019.2919300",
       "sameAs": "https://doi.org/10.1109/tccn.2019.2919300",
@@ -173,7 +173,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 358
+        "userInteractionCount": 360
       },
       "url": "https://doi.org/10.1109/tccn.2024.3424842",
       "sameAs": "https://doi.org/10.1109/tccn.2024.3424842",
@@ -239,7 +239,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 135
+        "userInteractionCount": 136
       },
       "url": "https://doi.org/10.1109/jproc.2024.3477331",
       "sameAs": "https://doi.org/10.1109/jproc.2024.3477331",
@@ -348,7 +348,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 57
+        "userInteractionCount": 58
       },
       "url": "https://doi.org/10.1109/twc.2025.3591456",
       "sameAs": "https://doi.org/10.1109/twc.2025.3591456",
@@ -598,7 +598,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 213
+        "userInteractionCount": 214
       }
     },
     {
@@ -640,7 +640,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 53
+        "userInteractionCount": 54
       }
     },
     {
@@ -850,7 +850,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 63
+        "userInteractionCount": 64
       }
     }
   ]

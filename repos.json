@@ -14,8 +14,8 @@
   {
     "slug": "semcomm/SwinJSCC",
     "url": "https://github.com/semcomm/SwinJSCC",
-    "stars": 213,
-    "stars_human": "213",
+    "stars": 214,
+    "stars_human": "214",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2308.09361",
     "paper_name": "SwinJSCC",
@@ -50,8 +50,8 @@
   {
     "slug": "mingyuyng/DiffJSCC",
     "url": "https://github.com/mingyuyng/DiffJSCC",
-    "stars": 53,
-    "stars_human": "53",
+    "stars": 54,
+    "stars_human": "54",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2404.17736",
     "paper_name": "DiffJSCC",
@@ -230,8 +230,8 @@
   {
     "slug": "ipc-lab/kaira",
     "url": "https://github.com/ipc-lab/kaira",
-    "stars": 63,
-    "stars_human": "63",
+    "stars": 64,
+    "stars_human": "64",
     "category": "Simulation Toolkits & Frameworks",
     "paper_key": null,
     "paper_name": "",

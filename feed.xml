@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-deep-jscc" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-deep-jscc/feed.xml</id>
-  <updated>2026-12-14T06:28:40Z</updated>
+  <updated>2026-12-14T22:53:52Z</updated>
   <entry>
     <title>Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding</title>
     <link href="https://doi.org/10.1109/twc.2026.3688951" rel="alternate"/>
@@ -39,7 +39,7 @@
     <id>https://github.com/selimfirat/awesome-deep-jscc#arxiv:2501.01138</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Generative &amp; Diffusion-Based JSCC"/>
-    <summary>Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 57 | Code: https://github.com/MauroZMJ/SGDJSCC</summary>
+    <summary>Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity. Venue: IEEE Transactions on Wireless Communications (2025) | Citations: 58 | Code: https://github.com/MauroZMJ/SGDJSCC</summary>
     <author><name>Maojun Zhang, Haotian Wu, Guangxu Zhu, Richeng Jin, Xiaoming Chen et al.</name></author>
   </entry>
   <entry>
@@ -66,7 +66,7 @@
     <id>https://github.com/selimfirat/awesome-deep-jscc#arxiv:2308.09361</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Foundational DeepJSCC &amp; Adaptive Architectures"/>
-    <summary>Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC. Venue: IEEE Transactions on Cognitive Communications and Networking (2024) | Citations: 358 | Code: https://github.com/semcomm/SwinJSCC</summary>
+    <summary>Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC. Venue: IEEE Transactions on Cognitive Communications and Networking (2024) | Citations: 360 | Code: https://github.com/semcomm/SwinJSCC</summary>
     <author><name>Ke Yang, Sixian Wang, Jincheng Dai, Xiaoqi Qin, Kai Niu et al.</name></author>
   </entry>
   <entry>
@@ -93,7 +93,7 @@
     <id>https://github.com/selimfirat/awesome-deep-jscc#arxiv:2409.17557</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Foundational DeepJSCC &amp; Adaptive Architectures"/>
-    <summary>Reviews information-theoretic foundations and neural architectures for practical deep joint source-channel coding across modalities. Venue: Proceedings of the IEEE (2024) | Citations: 135</summary>
+    <summary>Reviews information-theoretic foundations and neural architectures for practical deep joint source-channel coding across modalities. Venue: Proceedings of the IEEE (2024) | Citations: 136</summary>
     <author><name>Denız Gündüz, Michèle Wigger, Tze-Yang Tung, Ping Zhang, Yong Liang Xiao</name></author>
   </entry>
   <entry>
@@ -192,7 +192,7 @@
     <id>https://github.com/selimfirat/awesome-deep-jscc#arxiv:1809.01733</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Foundational DeepJSCC &amp; Adaptive Architectures"/>
-    <summary>Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes. Venue: IEEE Transactions on Cognitive Communications and Networking (2019) | Citations: 2005 | Code: https://github.com/vale817/DeepJSCC</summary>
+    <summary>Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes. Venue: IEEE Transactions on Cognitive Communications and Networking (2019) | Citations: 2009 | Code: https://github.com/vale817/DeepJSCC</summary>
     <author><name>Eirina Bourtsoulatze, David Burth Kurka, Denız Gündüz</name></author>
   </entry>
   <entry>
