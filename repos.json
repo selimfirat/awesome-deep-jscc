@@ -7,8 +7,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2211.00937",
     "paper_name": "WITT",
-    "paper_url": "https://arxiv.org/abs/2211.00937",
-    "description": "Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission."
+    "paper_url": "https://doi.org/10.1109/icassp49357.2023.10094735",
+    "description": "Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.",
+    "star_delta": 0
   },
   {
     "slug": "semcomm/SwinJSCC",
@@ -18,8 +19,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2308.09361",
     "paper_name": "SwinJSCC",
-    "paper_url": "https://arxiv.org/abs/2308.09361",
-    "description": "Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC."
+    "paper_url": "https://doi.org/10.1109/tccn.2024.3424842",
+    "description": "Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.",
+    "star_delta": 0
   },
   {
     "slug": "wsxtyrdd/NTSCC_JSAC22",
@@ -29,8 +31,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2112.10961",
     "paper_name": "NTSCC",
-    "paper_url": "https://arxiv.org/abs/2112.10961",
-    "description": "Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions."
+    "paper_url": "https://doi.org/10.1109/jsac.2022.3180802",
+    "description": "Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.",
+    "star_delta": 0
   },
   {
     "slug": "SongjieXie/Discrete-TaskOriented-JSCC",
@@ -40,8 +43,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2209.10382",
     "paper_name": "DT-JSCC",
-    "paper_url": "https://arxiv.org/abs/2209.10382",
-    "description": "Discrete task-oriented JSCC implementation with digital modulation constraints."
+    "paper_url": "https://doi.org/10.1109/jsac.2023.3288252",
+    "description": "Discrete task-oriented JSCC implementation with digital modulation constraints.",
+    "star_delta": 0
   },
   {
     "slug": "mingyuyng/DiffJSCC",
@@ -51,8 +55,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2404.17736",
     "paper_name": "DiffJSCC",
-    "paper_url": "https://arxiv.org/abs/2404.17736",
-    "description": "Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios."
+    "paper_url": "https://doi.org/10.1109/tmlcn.2025.3628535",
+    "description": "Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios.",
+    "star_delta": 0
   },
   {
     "slug": "MauroZMJ/SGDJSCC",
@@ -62,8 +67,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2501.01138",
     "paper_name": "Semantics-Guided Diffusion JSCC",
-    "paper_url": "https://arxiv.org/abs/2501.01138",
-    "description": "Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity."
+    "paper_url": "https://doi.org/10.1109/twc.2025.3591456",
+    "description": "Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity.",
+    "star_delta": 0
   },
   {
     "slug": "aprilbian/ST_JSCC",
@@ -73,8 +79,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2309.00470",
     "paper_name": "DeepJSCC-MIMO",
-    "paper_url": "https://arxiv.org/abs/2309.00470",
-    "description": "Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding."
+    "paper_url": "https://doi.org/10.1109/twc.2024.3422794",
+    "description": "Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/deepjscc-noma",
@@ -84,8 +91,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2211.09920",
     "paper_name": "MAC-DeepJSCC",
-    "paper_url": "https://arxiv.org/abs/2211.09920",
-    "description": "Official implementation of Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel."
+    "paper_url": "https://doi.org/10.1109/icc45041.2023.10279499",
+    "description": "Official implementation of Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/deepjscc-wz",
@@ -95,8 +103,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2310.04311",
     "paper_name": "DeepJSCC-WZ",
-    "paper_url": "https://arxiv.org/abs/2310.04311",
-    "description": "Official implementation of Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information."
+    "paper_url": "https://doi.org/10.1109/icmlcn59089.2024.10625214",
+    "description": "Official implementation of Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/deepjscc-diffusion",
@@ -106,8 +115,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2309.15889",
     "paper_name": "Diffusion-JSCC",
-    "paper_url": "https://arxiv.org/abs/2309.15889",
-    "description": "Official implementation of High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models."
+    "paper_url": "https://doi.org/10.1109/infocomwkshps61880.2024.10620904",
+    "description": "Official implementation of High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/deepJSCC-feedback",
@@ -117,8 +127,21 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1911.11174",
     "paper_name": "DeepJSCC-f",
-    "paper_url": "https://arxiv.org/abs/1911.11174",
-    "description": "Official implementation of DeepJSCC-f for wireless image transmission with channel feedback."
+    "paper_url": "https://doi.org/10.1109/jsait.2020.2987203",
+    "description": "Official implementation of DeepJSCC-f for wireless image transmission with channel feedback.",
+    "star_delta": 0
+  },
+  {
+    "slug": "jianhao-huang-aca/D2JSCC",
+    "url": "https://github.com/jianhao-huang-aca/D2JSCC",
+    "stars": 4,
+    "stars_human": "4",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1109/jsac.2025.3531546",
+    "paper_name": "D2-JSCC",
+    "paper_url": "https://doi.org/10.1109/jsac.2025.3531546",
+    "description": "Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints.",
+    "star_delta": 0
   },
   {
     "slug": "vale817/DeepJSCC",
@@ -128,8 +151,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1809.01733",
     "paper_name": "DeepJSCC",
-    "paper_url": "https://arxiv.org/abs/1809.01733",
-    "description": "Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes."
+    "paper_url": "https://doi.org/10.1109/tccn.2019.2919300",
+    "description": "Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/deepjscc-pnoma",
@@ -139,8 +163,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2504.03690",
     "paper_name": "NOMA-JSCC",
-    "paper_url": "https://arxiv.org/abs/2504.03690",
-    "description": "Official code for Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding (IEEE TWC 2026)."
+    "paper_url": "https://doi.org/10.1109/twc.2026.3688951",
+    "description": "Official code for Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding (IEEE TWC 2026).",
+    "star_delta": 0
   },
   {
     "slug": "computationelewetenschapsgroep/genai-telecom",
@@ -150,8 +175,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2309.08895",
     "paper_name": "CDDM",
-    "paper_url": "https://arxiv.org/abs/2309.08895",
-    "description": "Inserts a channel-noise-aware denoising diffusion module after Rayleigh and AWGN equalization to clean received JSCC latent representations."
+    "paper_url": "https://doi.org/10.1109/twc.2024.3379244",
+    "description": "Inserts a channel-noise-aware denoising diffusion module after Rayleigh and AWGN equalization to clean received JSCC latent representations.",
+    "star_delta": 0
   },
   {
     "slug": "hypnopump/jscc_tensorflow",
@@ -161,8 +187,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1802.06832",
     "paper_name": "Text-JSCC",
-    "paper_url": "https://arxiv.org/abs/1802.06832",
-    "description": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels."
+    "paper_url": "https://doi.org/10.1109/icassp.2018.8461983",
+    "description": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.",
+    "star_delta": 0
   },
   {
     "slug": "Ludan-daye/CSontrans",
@@ -172,8 +199,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2502.16468",
     "paper_name": "Generative & DeepJSCC Survey",
-    "paper_url": "https://arxiv.org/abs/2502.16468",
-    "description": "Surveys DeepJSCC, generative semantic communication, and task-oriented wireless transceiver architectures for 6G networks."
+    "paper_url": "https://doi.org/10.1109/comst.2025.3616973",
+    "description": "Surveys DeepJSCC, generative semantic communication, and task-oriented wireless transceiver architectures for 6G networks.",
+    "star_delta": 0
   },
   {
     "slug": "pyInvenio/generativejscc",
@@ -183,8 +211,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2211.13772",
     "paper_name": "Generative-JSCC",
-    "paper_url": "https://arxiv.org/abs/2211.13772",
-    "description": "Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise."
+    "paper_url": "https://doi.org/10.1109/jsac.2023.3288243",
+    "description": "Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.",
+    "star_delta": 0
   },
   {
     "slug": "NVlabs/sionna",
@@ -195,7 +224,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "GPU-accelerated open-source library for physical-layer wireless communication research."
+    "description": "GPU-accelerated open-source library for physical-layer wireless communication research.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/kaira",
@@ -206,6 +236,7 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding."
+    "description": "PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding.",
+    "star_delta": 0
   }
 ]

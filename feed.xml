@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-deep-jscc/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-deep-jscc" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-deep-jscc/feed.xml</id>
-  <updated>2026-12-14T05:48:52Z</updated>
+  <updated>2026-12-14T06:28:40Z</updated>
   <entry>
     <title>Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding</title>
     <link href="https://doi.org/10.1109/twc.2026.3688951" rel="alternate"/>
@@ -21,7 +21,7 @@
     <id>https://github.com/selimfirat/awesome-deep-jscc#doi:10.1109/jsac.2025.3531546</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Nonlinear Transform &amp; Digital-Modulation JSCC"/>
-    <summary>Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints. Venue: IEEE Journal on Selected Areas in Communications (2025) | Citations: 105</summary>
+    <summary>Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints. Venue: IEEE Journal on Selected Areas in Communications (2025) | Citations: 105 | Code: https://github.com/jianhao-huang-aca/D2JSCC</summary>
     <author><name>Jianhao Huang, Kai Yuan, Chuan Zhen Huang, Kaibin Huang</name></author>
   </entry>
   <entry>

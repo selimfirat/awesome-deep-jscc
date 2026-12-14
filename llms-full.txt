@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-deep-jscc
 Last Updated: 2026-12-14
-Counts: 22 papers, 19 open-source repositories
+Counts: 22 papers, 20 open-source repositories
 Topics: deep-jscc, joint-source-channel-coding, semantic-communication, wireless-communications, diffusion-models, noma, kaira, swinjscc, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications.
@@ -11,55 +11,55 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 
 ### Deep Joint Source-Channel Coding for Wireless Image Transmission
 - Year: 2019 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 2005 | arXiv: 1809.01733 | DOI: 10.1109/tccn.2019.2919300 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/1809.01733
+- Paper URL: https://doi.org/10.1109/tccn.2019.2919300
 - PDF URL: https://arxiv.org/pdf/1809.01733
 - Code URL: https://github.com/vale817/DeepJSCC
 - Summary: Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
 
 ### DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback
 - Year: 2020 | Venue: IEEE Journal on Selected Areas in Information Theory | Citations: 612 | arXiv: 1911.11174 | DOI: 10.1109/jsait.2020.2987203 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/1911.11174
+- Paper URL: https://doi.org/10.1109/jsait.2020.2987203
 - PDF URL: https://arxiv.org/pdf/1911.11174
 - Code URL: https://github.com/ipc-lab/deepJSCC-feedback
 - Summary: Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.
 
 ### Deep Learning for Joint Source-Channel Coding of Text
 - Year: 2018 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 553 | arXiv: 1802.06832 | DOI: 10.1109/icassp.2018.8461983 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/1802.06832
+- Paper URL: https://doi.org/10.1109/icassp.2018.8461983
 - PDF URL: https://arxiv.org/pdf/1802.06832
 - Code URL: https://github.com/hypnopump/jscc_tensorflow
 - Summary: Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.
 
 ### SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding
 - Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 358 | arXiv: 2308.09361 | DOI: 10.1109/tccn.2024.3424842 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2308.09361
+- Paper URL: https://doi.org/10.1109/tccn.2024.3424842
 - PDF URL: https://arxiv.org/pdf/2308.09361
 - Code URL: https://github.com/semcomm/SwinJSCC
 - Summary: Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.
 
 ### WITT: A Wireless Image Transmission Transformer for Semantic Communications
 - Year: 2023 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 294 | arXiv: 2211.00937 | DOI: 10.1109/icassp49357.2023.10094735 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2211.00937
+- Paper URL: https://doi.org/10.1109/icassp49357.2023.10094735
 - PDF URL: https://arxiv.org/pdf/2211.00937
 - Code URL: https://github.com/KeYang8/WITT
 - Summary: Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
 
 ### Deep Joint Source-Channel Coding for Adaptive Image Transmission Over MIMO Channels
 - Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 161 | arXiv: 2309.00470 | DOI: 10.1109/twc.2024.3422794 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2309.00470
+- Paper URL: https://doi.org/10.1109/twc.2024.3422794
 - PDF URL: https://arxiv.org/pdf/2309.00470
 - Code URL: https://github.com/aprilbian/ST_JSCC
 - Summary: Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding.
 
 ### Joint Source–Channel Coding: Fundamentals and Recent Progress in Practical Designs
 - Year: 2024 | Venue: Proceedings of the IEEE | Citations: 135 | arXiv: 2409.17557 | DOI: 10.1109/jproc.2024.3477331 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2409.17557
+- Paper URL: https://doi.org/10.1109/jproc.2024.3477331
 - PDF URL: https://arxiv.org/pdf/2409.17557
 - Summary: Reviews information-theoretic foundations and neural architectures for practical deep joint source-channel coding across modalities.
 
 ### A Contemporary Survey on Semantic Communications: Theory of Mind, Generative AI, and Deep Joint Source-Channel Coding
 - Year: 2025 | Venue: IEEE Communications Surveys & Tutorials | Citations: 105 | arXiv: 2502.16468 | DOI: 10.1109/comst.2025.3616973 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2502.16468
+- Paper URL: https://doi.org/10.1109/comst.2025.3616973
 - PDF URL: https://arxiv.org/pdf/2502.16468
 - Code URL: https://github.com/Ludan-daye/CSontrans
 - Summary: Surveys DeepJSCC, generative semantic communication, and task-oriented wireless transceiver architectures for 6G networks.
@@ -68,35 +68,35 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 
 ### Generative Joint Source-Channel Coding for Semantic Image Transmission
 - Year: 2023 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 268 | arXiv: 2211.13772 | DOI: 10.1109/jsac.2023.3288243 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2211.13772
+- Paper URL: https://doi.org/10.1109/jsac.2023.3288243
 - PDF URL: https://arxiv.org/pdf/2211.13772
 - Code URL: https://github.com/pyInvenio/generativejscc
 - Summary: Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.
 
 ### CDDM: Channel Denoising Diffusion Models for Wireless Semantic Communications
 - Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 236 | arXiv: 2309.08895 | DOI: 10.1109/twc.2024.3379244 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2309.08895
+- Paper URL: https://doi.org/10.1109/twc.2024.3379244
 - PDF URL: https://arxiv.org/pdf/2309.08895
 - Code URL: https://github.com/computationelewetenschapsgroep/genai-telecom
 - Summary: Inserts a channel-noise-aware denoising diffusion module after Rayleigh and AWGN equalization to clean received JSCC latent representations.
 
 ### High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models
 - Year: 2024 | Venue: IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS) | Citations: 63 | arXiv: 2309.15889 | DOI: 10.1109/infocomwkshps61880.2024.10620904 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2309.15889
+- Paper URL: https://doi.org/10.1109/infocomwkshps61880.2024.10620904
 - PDF URL: https://arxiv.org/pdf/2309.15889
 - Code URL: https://github.com/ipc-lab/deepjscc-diffusion
 - Summary: Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.
 
 ### Semantics-Guided Diffusion for Deep Joint Source-Channel Coding in Wireless Image Transmission
 - Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 57 | arXiv: 2501.01138 | DOI: 10.1109/twc.2025.3591456 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2501.01138
+- Paper URL: https://doi.org/10.1109/twc.2025.3591456
 - PDF URL: https://arxiv.org/pdf/2501.01138
 - Code URL: https://github.com/MauroZMJ/SGDJSCC
 - Summary: Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity.
 
 ### Diffusion-Aided Joint Source Channel Coding for High Realism Wireless Image Transmission
 - Year: 2025 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 45 | arXiv: 2404.17736 | DOI: 10.1109/tmlcn.2025.3628535 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2404.17736
+- Paper URL: https://doi.org/10.1109/tmlcn.2025.3628535
 - PDF URL: https://arxiv.org/pdf/2404.17736
 - Code URL: https://github.com/mingyuyng/DiffJSCC
 - Summary: Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios.
@@ -105,27 +105,27 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 
 ### Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel
 - Year: 2023 | Venue: International Conference on Communications | Citations: 49 | arXiv: 2211.09920 | DOI: 10.1109/icc45041.2023.10279499 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2211.09920
+- Paper URL: https://doi.org/10.1109/icc45041.2023.10279499
 - PDF URL: https://arxiv.org/pdf/2211.09920
 - Code URL: https://github.com/ipc-lab/deepjscc-noma
 - Summary: Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.
 
 ### Process-and-Forward: Deep Joint Source-Channel Coding Over Cooperative Relay Networks
 - Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 36 | arXiv: 2403.10613 | DOI: 10.1109/jsac.2025.3531579 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2403.10613
+- Paper URL: https://doi.org/10.1109/jsac.2025.3531579
 - PDF URL: https://arxiv.org/pdf/2403.10613
 - Summary: Extends DeepJSCC to half-duplex cooperative relay channels by jointly optimizing neural relay processing and destination decoding.
 
 ### Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information
 - Year: 2024 | Venue: IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN) | Citations: 18 | arXiv: 2310.04311 | DOI: 10.1109/icmlcn59089.2024.10625214 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2310.04311
+- Paper URL: https://doi.org/10.1109/icmlcn59089.2024.10625214
 - PDF URL: https://arxiv.org/pdf/2310.04311
 - Code URL: https://github.com/ipc-lab/deepjscc-wz
 - Summary: Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.
 
 ### Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding
 - Year: 2026 | Venue: IEEE Transactions on Wireless Communications | Citations: 5 | arXiv: 2504.03690 | DOI: 10.1109/twc.2026.3688951 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2504.03690
+- Paper URL: https://doi.org/10.1109/twc.2026.3688951
 - PDF URL: https://arxiv.org/pdf/2504.03690
 - Code URL: https://github.com/ipc-lab/deepjscc-pnoma
 - Summary: Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.
@@ -134,33 +134,34 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 
 ### Nonlinear Transform Source-Channel Coding for Semantic Communications
 - Year: 2022 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 478 | arXiv: 2112.10961 | DOI: 10.1109/jsac.2022.3180802 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2112.10961
+- Paper URL: https://doi.org/10.1109/jsac.2022.3180802
 - PDF URL: https://arxiv.org/pdf/2112.10961
 - Code URL: https://github.com/wsxtyrdd/NTSCC_JSAC22
 - Summary: Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
 
 ### DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding
 - Year: 2022 | Venue: IEEE Journal on Selected Areas in Information Theory | Citations: 203 | arXiv: 2111.13042 | DOI: 10.1109/jsait.2022.3231042 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2111.13042
+- Paper URL: https://doi.org/10.1109/jsait.2022.3231042
 - PDF URL: https://arxiv.org/pdf/2111.13042
 - Summary: Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.
 
 ### Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation
 - Year: 2023 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 175 | arXiv: 2209.10382 | DOI: 10.1109/jsac.2023.3288252 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2209.10382
+- Paper URL: https://doi.org/10.1109/jsac.2023.3288252
 - PDF URL: https://arxiv.org/pdf/2209.10382
 - Code URL: https://github.com/SongjieXie/Discrete-TaskOriented-JSCC
 - Summary: Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.
 
 ### Joint Source-Channel Coding for Channel-Adaptive Digital Semantic Communications
 - Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 107 | arXiv: 2311.08146 | DOI: 10.1109/tccn.2024.3422496 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2311.08146
+- Paper URL: https://doi.org/10.1109/tccn.2024.3422496
 - PDF URL: https://arxiv.org/pdf/2311.08146
 - Summary: Combines discrete constellation mapping with SNR-adaptive modulation selection for digital DeepJSCC over fading channels.
 
 ### D²-JSCC: Digital Deep Joint Source-Channel Coding for Semantic Communications
 - Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 105 | DOI: 10.1109/jsac.2025.3531546 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jsac.2025.3531546
+- Code URL: https://github.com/jianhao-huang-aca/D2JSCC
 - Summary: Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints.
 
 ## Open-Source Repositories
@@ -178,6 +179,7 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - ipc-lab/deepjscc-wz (ipc-lab/deepjscc-wz) | Stars: 26 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-wz | Official implementation of Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information.
 - ipc-lab/deepjscc-diffusion (ipc-lab/deepjscc-diffusion) | Stars: 16 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-diffusion | Official implementation of High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models.
 - ipc-lab/deepJSCC-feedback (ipc-lab/deepJSCC-feedback) | Stars: 15 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepJSCC-feedback | Official implementation of DeepJSCC-f for wireless image transmission with channel feedback.
+- jianhao-huang-aca/D2JSCC (jianhao-huang-aca/D2JSCC) | Stars: 4 | Category: Paper Implementations | URL: https://github.com/jianhao-huang-aca/D2JSCC | Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints.
 - vale817/DeepJSCC (vale817/DeepJSCC) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/vale817/DeepJSCC | Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
 - ipc-lab/deepjscc-pnoma (ipc-lab/deepjscc-pnoma) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-pnoma | Official code for Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding (IEEE TWC 2026).
 - computationelewetenschapsgroep/genai-telecom (computationelewetenschapsgroep/genai-telecom) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/computationelewetenschapsgroep/genai-telecom | Inserts a channel-noise-aware denoising diffusion module after Rayleigh and AWGN equalization to clean received JSCC latent representations.

@@ -109,8 +109,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 2005
       },
-      "url": "https://arxiv.org/abs/1809.01733",
-      "sameAs": "https://arxiv.org/abs/1809.01733",
+      "url": "https://doi.org/10.1109/tccn.2019.2919300",
+      "sameAs": "https://doi.org/10.1109/tccn.2019.2919300",
       "identifier": "https://doi.org/10.1109/tccn.2019.2919300",
       "publication": "IEEE Transactions on Cognitive Communications and Networking",
       "codeRepository": "https://github.com/vale817/DeepJSCC"
@@ -131,8 +131,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 612
       },
-      "url": "https://arxiv.org/abs/1911.11174",
-      "sameAs": "https://arxiv.org/abs/1911.11174",
+      "url": "https://doi.org/10.1109/jsait.2020.2987203",
+      "sameAs": "https://doi.org/10.1109/jsait.2020.2987203",
       "identifier": "https://doi.org/10.1109/jsait.2020.2987203",
       "publication": "IEEE Journal on Selected Areas in Information Theory",
       "codeRepository": "https://github.com/ipc-lab/deepJSCC-feedback"
@@ -153,8 +153,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 553
       },
-      "url": "https://arxiv.org/abs/1802.06832",
-      "sameAs": "https://arxiv.org/abs/1802.06832",
+      "url": "https://doi.org/10.1109/icassp.2018.8461983",
+      "sameAs": "https://doi.org/10.1109/icassp.2018.8461983",
       "identifier": "https://doi.org/10.1109/icassp.2018.8461983",
       "publication": "IEEE International Conference on Acoustics Speech and Signal Processing",
       "codeRepository": "https://github.com/hypnopump/jscc_tensorflow"
@@ -175,8 +175,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 358
       },
-      "url": "https://arxiv.org/abs/2308.09361",
-      "sameAs": "https://arxiv.org/abs/2308.09361",
+      "url": "https://doi.org/10.1109/tccn.2024.3424842",
+      "sameAs": "https://doi.org/10.1109/tccn.2024.3424842",
       "identifier": "https://doi.org/10.1109/tccn.2024.3424842",
       "publication": "IEEE Transactions on Cognitive Communications and Networking",
       "codeRepository": "https://github.com/semcomm/SwinJSCC"
@@ -197,8 +197,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 294
       },
-      "url": "https://arxiv.org/abs/2211.00937",
-      "sameAs": "https://arxiv.org/abs/2211.00937",
+      "url": "https://doi.org/10.1109/icassp49357.2023.10094735",
+      "sameAs": "https://doi.org/10.1109/icassp49357.2023.10094735",
       "identifier": "https://doi.org/10.1109/icassp49357.2023.10094735",
       "publication": "IEEE International Conference on Acoustics Speech and Signal Processing",
       "codeRepository": "https://github.com/KeYang8/WITT"
@@ -219,8 +219,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 161
       },
-      "url": "https://arxiv.org/abs/2309.00470",
-      "sameAs": "https://arxiv.org/abs/2309.00470",
+      "url": "https://doi.org/10.1109/twc.2024.3422794",
+      "sameAs": "https://doi.org/10.1109/twc.2024.3422794",
       "identifier": "https://doi.org/10.1109/twc.2024.3422794",
       "publication": "IEEE Transactions on Wireless Communications",
       "codeRepository": "https://github.com/aprilbian/ST_JSCC"
@@ -241,8 +241,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 135
       },
-      "url": "https://arxiv.org/abs/2409.17557",
-      "sameAs": "https://arxiv.org/abs/2409.17557",
+      "url": "https://doi.org/10.1109/jproc.2024.3477331",
+      "sameAs": "https://doi.org/10.1109/jproc.2024.3477331",
       "identifier": "https://doi.org/10.1109/jproc.2024.3477331",
       "publication": "Proceedings of the IEEE"
     },
@@ -262,8 +262,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 105
       },
-      "url": "https://arxiv.org/abs/2502.16468",
-      "sameAs": "https://arxiv.org/abs/2502.16468",
+      "url": "https://doi.org/10.1109/comst.2025.3616973",
+      "sameAs": "https://doi.org/10.1109/comst.2025.3616973",
       "identifier": "https://doi.org/10.1109/comst.2025.3616973",
       "publication": "IEEE Communications Surveys & Tutorials",
       "codeRepository": "https://github.com/Ludan-daye/CSontrans"
@@ -284,8 +284,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 268
       },
-      "url": "https://arxiv.org/abs/2211.13772",
-      "sameAs": "https://arxiv.org/abs/2211.13772",
+      "url": "https://doi.org/10.1109/jsac.2023.3288243",
+      "sameAs": "https://doi.org/10.1109/jsac.2023.3288243",
       "identifier": "https://doi.org/10.1109/jsac.2023.3288243",
       "publication": "IEEE Journal on Selected Areas in Communications",
       "codeRepository": "https://github.com/pyInvenio/generativejscc"
@@ -306,8 +306,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 236
       },
-      "url": "https://arxiv.org/abs/2309.08895",
-      "sameAs": "https://arxiv.org/abs/2309.08895",
+      "url": "https://doi.org/10.1109/twc.2024.3379244",
+      "sameAs": "https://doi.org/10.1109/twc.2024.3379244",
       "identifier": "https://doi.org/10.1109/twc.2024.3379244",
       "publication": "IEEE Transactions on Wireless Communications",
       "codeRepository": "https://github.com/computationelewetenschapsgroep/genai-telecom"
@@ -328,8 +328,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 63
       },
-      "url": "https://arxiv.org/abs/2309.15889",
-      "sameAs": "https://arxiv.org/abs/2309.15889",
+      "url": "https://doi.org/10.1109/infocomwkshps61880.2024.10620904",
+      "sameAs": "https://doi.org/10.1109/infocomwkshps61880.2024.10620904",
       "identifier": "https://doi.org/10.1109/infocomwkshps61880.2024.10620904",
       "publication": "IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-diffusion"
@@ -350,8 +350,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 57
       },
-      "url": "https://arxiv.org/abs/2501.01138",
-      "sameAs": "https://arxiv.org/abs/2501.01138",
+      "url": "https://doi.org/10.1109/twc.2025.3591456",
+      "sameAs": "https://doi.org/10.1109/twc.2025.3591456",
       "identifier": "https://doi.org/10.1109/twc.2025.3591456",
       "publication": "IEEE Transactions on Wireless Communications",
       "codeRepository": "https://github.com/MauroZMJ/SGDJSCC"
@@ -372,8 +372,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 45
       },
-      "url": "https://arxiv.org/abs/2404.17736",
-      "sameAs": "https://arxiv.org/abs/2404.17736",
+      "url": "https://doi.org/10.1109/tmlcn.2025.3628535",
+      "sameAs": "https://doi.org/10.1109/tmlcn.2025.3628535",
       "identifier": "https://doi.org/10.1109/tmlcn.2025.3628535",
       "publication": "IEEE Transactions on Machine Learning in Communications and Networking",
       "codeRepository": "https://github.com/mingyuyng/DiffJSCC"
@@ -394,8 +394,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 49
       },
-      "url": "https://arxiv.org/abs/2211.09920",
-      "sameAs": "https://arxiv.org/abs/2211.09920",
+      "url": "https://doi.org/10.1109/icc45041.2023.10279499",
+      "sameAs": "https://doi.org/10.1109/icc45041.2023.10279499",
       "identifier": "https://doi.org/10.1109/icc45041.2023.10279499",
       "publication": "International Conference on Communications",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-noma"
@@ -416,8 +416,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 36
       },
-      "url": "https://arxiv.org/abs/2403.10613",
-      "sameAs": "https://arxiv.org/abs/2403.10613",
+      "url": "https://doi.org/10.1109/jsac.2025.3531579",
+      "sameAs": "https://doi.org/10.1109/jsac.2025.3531579",
       "identifier": "https://doi.org/10.1109/jsac.2025.3531579",
       "publication": "IEEE Journal on Selected Areas in Communications"
     },
@@ -437,8 +437,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 18
       },
-      "url": "https://arxiv.org/abs/2310.04311",
-      "sameAs": "https://arxiv.org/abs/2310.04311",
+      "url": "https://doi.org/10.1109/icmlcn59089.2024.10625214",
+      "sameAs": "https://doi.org/10.1109/icmlcn59089.2024.10625214",
       "identifier": "https://doi.org/10.1109/icmlcn59089.2024.10625214",
       "publication": "IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-wz"
@@ -459,8 +459,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 5
       },
-      "url": "https://arxiv.org/abs/2504.03690",
-      "sameAs": "https://arxiv.org/abs/2504.03690",
+      "url": "https://doi.org/10.1109/twc.2026.3688951",
+      "sameAs": "https://doi.org/10.1109/twc.2026.3688951",
       "identifier": "https://doi.org/10.1109/twc.2026.3688951",
       "publication": "IEEE Transactions on Wireless Communications",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-pnoma"
@@ -481,8 +481,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 478
       },
-      "url": "https://arxiv.org/abs/2112.10961",
-      "sameAs": "https://arxiv.org/abs/2112.10961",
+      "url": "https://doi.org/10.1109/jsac.2022.3180802",
+      "sameAs": "https://doi.org/10.1109/jsac.2022.3180802",
       "identifier": "https://doi.org/10.1109/jsac.2022.3180802",
       "publication": "IEEE Journal on Selected Areas in Communications",
       "codeRepository": "https://github.com/wsxtyrdd/NTSCC_JSAC22"
@@ -503,8 +503,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 203
       },
-      "url": "https://arxiv.org/abs/2111.13042",
-      "sameAs": "https://arxiv.org/abs/2111.13042",
+      "url": "https://doi.org/10.1109/jsait.2022.3231042",
+      "sameAs": "https://doi.org/10.1109/jsait.2022.3231042",
       "identifier": "https://doi.org/10.1109/jsait.2022.3231042",
       "publication": "IEEE Journal on Selected Areas in Information Theory"
     },
@@ -524,8 +524,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 175
       },
-      "url": "https://arxiv.org/abs/2209.10382",
-      "sameAs": "https://arxiv.org/abs/2209.10382",
+      "url": "https://doi.org/10.1109/jsac.2023.3288252",
+      "sameAs": "https://doi.org/10.1109/jsac.2023.3288252",
       "identifier": "https://doi.org/10.1109/jsac.2023.3288252",
       "publication": "IEEE Journal on Selected Areas in Communications",
       "codeRepository": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC"
@@ -546,8 +546,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 107
       },
-      "url": "https://arxiv.org/abs/2311.08146",
-      "sameAs": "https://arxiv.org/abs/2311.08146",
+      "url": "https://doi.org/10.1109/tccn.2024.3422496",
+      "sameAs": "https://doi.org/10.1109/tccn.2024.3422496",
       "identifier": "https://doi.org/10.1109/tccn.2024.3422496",
       "publication": "IEEE Transactions on Cognitive Communications and Networking"
     },
@@ -570,7 +570,8 @@
       "url": "https://doi.org/10.1109/jsac.2025.3531546",
       "sameAs": "https://doi.org/10.1109/jsac.2025.3531546",
       "identifier": "https://doi.org/10.1109/jsac.2025.3531546",
-      "publication": "IEEE Journal on Selected Areas in Communications"
+      "publication": "IEEE Journal on Selected Areas in Communications",
+      "codeRepository": "https://github.com/jianhao-huang-aca/D2JSCC"
     },
     {
       "@type": "SoftwareSourceCode",
@@ -729,6 +730,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-12",
+      "name": "jianhao-huang-aca/D2JSCC",
+      "codeRepository": "https://github.com/jianhao-huang-aca/D2JSCC",
+      "url": "https://github.com/jianhao-huang-aca/D2JSCC",
+      "applicationCategory": "Paper Implementations",
+      "description": "Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 4
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-13",
       "name": "vale817/DeepJSCC",
       "codeRepository": "https://github.com/vale817/DeepJSCC",
       "url": "https://github.com/vale817/DeepJSCC",
@@ -742,7 +757,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-14",
       "name": "ipc-lab/deepjscc-pnoma",
       "codeRepository": "https://github.com/ipc-lab/deepjscc-pnoma",
       "url": "https://github.com/ipc-lab/deepjscc-pnoma",
@@ -756,7 +771,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-15",
       "name": "computationelewetenschapsgroep/genai-telecom",
       "codeRepository": "https://github.com/computationelewetenschapsgroep/genai-telecom",
       "url": "https://github.com/computationelewetenschapsgroep/genai-telecom",
@@ -770,7 +785,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-16",
       "name": "hypnopump/jscc_tensorflow",
       "codeRepository": "https://github.com/hypnopump/jscc_tensorflow",
       "url": "https://github.com/hypnopump/jscc_tensorflow",
@@ -784,7 +799,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-16",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-17",
       "name": "Ludan-daye/CSontrans",
       "codeRepository": "https://github.com/Ludan-daye/CSontrans",
       "url": "https://github.com/Ludan-daye/CSontrans",
@@ -798,7 +813,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-17",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-18",
       "name": "pyInvenio/generativejscc",
       "codeRepository": "https://github.com/pyInvenio/generativejscc",
       "url": "https://github.com/pyInvenio/generativejscc",
@@ -812,7 +827,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-19",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -826,7 +841,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-19",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-20",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",
