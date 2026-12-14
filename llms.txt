@@ -39,7 +39,7 @@ Inclusion criteria:
 
 ## Top Open-Source Repositories
 
-- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1751 stars, Simulation Toolkits & Frameworks): GPU-accelerated open-source library for physical-layer wireless communication research.
+- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits & Frameworks): GPU-accelerated open-source library for physical-layer wireless communication research.
 - [KeYang8/WITT](https://github.com/KeYang8/WITT) (215 stars, Paper Implementations): Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
 - [semcomm/SwinJSCC](https://github.com/semcomm/SwinJSCC) (213 stars, Paper Implementations): Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.
 - [wsxtyrdd/NTSCC_JSAC22](https://github.com/wsxtyrdd/NTSCC_JSAC22) (110 stars, Paper Implementations): Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
