@@ -38,10 +38,10 @@
     "stars": 56,
     "stars_human": "56",
     "category": "Paper Implementations",
-    "paper_key": null,
-    "paper_name": "",
-    "paper_url": "",
-    "description": "Discrete task-oriented JSCC implementation with digital modulation constraints."
+    "paper_key": "arxiv:2209.10382",
+    "paper_name": "DT-JSCC",
+    "paper_url": "https://arxiv.org/abs/2209.10382",
+    "description": "Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels."
   },
   {
     "slug": "ipc-lab/deepjscc-noma",

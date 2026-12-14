@@ -1,6 +1,6 @@
 # Awesome DeepJSCC
 
-> Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications. Maintained at https://github.com/selimfirat/awesome-deep-jscc (12 papers, 14 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications. Maintained at https://github.com/selimfirat/awesome-deep-jscc (13 papers, 14 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -16,7 +16,7 @@
 - **Foundational DeepJSCC & Adaptive Architectures**: 5 papers
 - **Generative & Diffusion-Based JSCC**: 2 papers
 - **Distributed, Multi-User & NOMA JSCC**: 3 papers
-- **Nonlinear Transform & Digital-Modulation JSCC**: 2 papers
+- **Nonlinear Transform & Digital-Modulation JSCC**: 3 papers
 
 Inclusion criteria:
 - End-to-end neural joint source-channel coding (DeepJSCC) for images, video, text, and multimodal data
@@ -34,8 +34,8 @@ Inclusion criteria:
 - [WITT: A Wireless Image Transmission Transformer for Semantic Communications](https://arxiv.org/abs/2211.00937) (2023, IEEE International Conference on Acoustics Speech and Signal Processing, 294 citations): Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
 - [Generative Joint Source-Channel Coding for Semantic Image Transmission](https://arxiv.org/abs/2211.13772) (2023, IEEE Journal on Selected Areas in Communications, 268 citations): Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.
 - [DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding](https://arxiv.org/abs/2111.13042) (2022, IEEE Journal on Selected Areas in Information Theory, 203 citations): Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.
+- [Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation](https://arxiv.org/abs/2209.10382) (2023, IEEE Journal on Selected Areas in Communications, 175 citations): Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.
 - [High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models](https://arxiv.org/abs/2309.15889) (2024, IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS), 63 citations): Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.
-- [Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel](https://arxiv.org/abs/2211.09920) (2023, International Conference on Communications, 49 citations): Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.
 
 ## Top Open-Source Repositories
 
@@ -44,7 +44,7 @@ Inclusion criteria:
 - [semcomm/SwinJSCC](https://github.com/semcomm/SwinJSCC) (213 stars, Paper Implementations): Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.
 - [wsxtyrdd/NTSCC_JSAC22](https://github.com/wsxtyrdd/NTSCC_JSAC22) (110 stars, Paper Implementations): Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless communication systems, DeepJSCC, and neural channel coding.
-- [SongjieXie/Discrete-TaskOriented-JSCC](https://github.com/SongjieXie/Discrete-TaskOriented-JSCC) (56 stars, Paper Implementations): Discrete task-oriented JSCC implementation with digital modulation constraints.
+- [SongjieXie/Discrete-TaskOriented-JSCC](https://github.com/SongjieXie/Discrete-TaskOriented-JSCC) (56 stars, Paper Implementations): Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.
 - [ipc-lab/deepjscc-noma](https://github.com/ipc-lab/deepjscc-noma) (34 stars, Paper Implementations): Transmits correlated images from distributed encoders over a noisy multiple-access channel with joint neural decoding.
 - [ipc-lab/deepjscc-wz](https://github.com/ipc-lab/deepjscc-wz) (26 stars, Paper Implementations): Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.
 - [ipc-lab/deepjscc-diffusion](https://github.com/ipc-lab/deepjscc-diffusion) (16 stars, Paper Implementations): Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.

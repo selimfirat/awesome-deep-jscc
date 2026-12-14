@@ -357,6 +357,28 @@
       "publication": "IEEE Journal on Selected Areas in Information Theory"
     },
     {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-deep-jscc#paper-13",
+      "name": "Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation",
+      "headline": "Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation",
+      "datePublished": "2023",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-deep-jscc#dataset"
+      },
+      "about": "Nonlinear Transform & Digital-Modulation JSCC",
+      "description": "Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 175
+      },
+      "url": "https://arxiv.org/abs/2209.10382",
+      "sameAs": "https://arxiv.org/abs/2209.10382",
+      "identifier": "https://doi.org/10.1109/jsac.2023.3288252",
+      "publication": "IEEE Journal on Selected Areas in Communications",
+      "codeRepository": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC"
+    },
+    {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-deep-jscc#repo-1",
       "name": "KeYang8/WITT",
@@ -405,7 +427,7 @@
       "codeRepository": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
       "url": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
       "applicationCategory": "Paper Implementations",
-      "description": "Discrete task-oriented JSCC implementation with digital modulation constraints.",
+      "description": "Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",

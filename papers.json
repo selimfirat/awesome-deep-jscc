@@ -265,5 +265,29 @@
     "category": "Nonlinear Transform & Digital-Modulation JSCC",
     "summary": "Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.",
     "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2209.10382",
+    "short_name": "DT-JSCC",
+    "title": "Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation",
+    "authors": [
+      "Songjie Xie",
+      "Shuai Ma",
+      "Ming Ding",
+      "Yuanming Shi",
+      "MingJian Tang",
+      "Youlong Wu"
+    ],
+    "year": 2023,
+    "citations": 175,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": "2209.10382",
+    "doi": "10.1109/jsac.2023.3288252",
+    "url": "https://arxiv.org/abs/2209.10382",
+    "pdf_url": "https://arxiv.org/pdf/2209.10382",
+    "code_url": "https://github.com/SongjieXie/Discrete-TaskOriented-JSCC",
+    "category": "Nonlinear Transform & Digital-Modulation JSCC",
+    "summary": "Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.",
+    "is_core_seed": true
   }
 ]
