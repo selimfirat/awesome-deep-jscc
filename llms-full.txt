@@ -1,8 +1,8 @@
 # Awesome DeepJSCC (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-deep-jscc
-Last Updated: 2026-12-14
-Counts: 22 papers, 20 open-source repositories
+Last Updated: 2026-12-16
+Counts: 37 papers, 24 open-source repositories
 Topics: deep-jscc, joint-source-channel-coding, semantic-communication, wireless-communications, diffusion-models, noma, kaira, swinjscc, awesome-list, machine-learning, research-papers, llms-txt, 6g
 
 Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications.
@@ -10,42 +10,42 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 ## Foundational DeepJSCC & Adaptive Architectures
 
 ### Deep Joint Source-Channel Coding for Wireless Image Transmission
-- Year: 2019 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 2009 | arXiv: 1809.01733 | DOI: 10.1109/tccn.2019.2919300 | Added: 2026-12-14
+- Year: 2019 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 2022 | arXiv: 1809.01733 | DOI: 10.1109/tccn.2019.2919300 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/tccn.2019.2919300
 - PDF URL: https://arxiv.org/pdf/1809.01733
 - Code URL: https://github.com/vale817/DeepJSCC
 - Summary: Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
 
 ### DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback
-- Year: 2020 | Venue: IEEE Journal on Selected Areas in Information Theory | Citations: 612 | arXiv: 1911.11174 | DOI: 10.1109/jsait.2020.2987203 | Added: 2026-12-14
+- Year: 2020 | Venue: IEEE Journal on Selected Areas in Information Theory | Citations: 614 | arXiv: 1911.11174 | DOI: 10.1109/jsait.2020.2987203 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jsait.2020.2987203
 - PDF URL: https://arxiv.org/pdf/1911.11174
 - Code URL: https://github.com/ipc-lab/deepJSCC-feedback
 - Summary: Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.
 
 ### Deep Learning for Joint Source-Channel Coding of Text
-- Year: 2018 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 553 | arXiv: 1802.06832 | DOI: 10.1109/icassp.2018.8461983 | Added: 2026-12-14
+- Year: 2018 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 555 | arXiv: 1802.06832 | DOI: 10.1109/icassp.2018.8461983 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/icassp.2018.8461983
 - PDF URL: https://arxiv.org/pdf/1802.06832
 - Code URL: https://github.com/hypnopump/jscc_tensorflow
 - Summary: Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.
 
 ### SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding
-- Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 360 | arXiv: 2308.09361 | DOI: 10.1109/tccn.2024.3424842 | Added: 2026-12-14
+- Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 363 | arXiv: 2308.09361 | DOI: 10.1109/tccn.2024.3424842 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/tccn.2024.3424842
 - PDF URL: https://arxiv.org/pdf/2308.09361
 - Code URL: https://github.com/semcomm/SwinJSCC
 - Summary: Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.
 
 ### WITT: A Wireless Image Transmission Transformer for Semantic Communications
-- Year: 2023 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 294 | arXiv: 2211.00937 | DOI: 10.1109/icassp49357.2023.10094735 | Added: 2026-12-14
+- Year: 2023 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 295 | arXiv: 2211.00937 | DOI: 10.1109/icassp49357.2023.10094735 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/icassp49357.2023.10094735
 - PDF URL: https://arxiv.org/pdf/2211.00937
 - Code URL: https://github.com/KeYang8/WITT
 - Summary: Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
 
 ### Deep Joint Source-Channel Coding for Adaptive Image Transmission Over MIMO Channels
-- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 161 | arXiv: 2309.00470 | DOI: 10.1109/twc.2024.3422794 | Added: 2026-12-14
+- Year: 2024 | Venue: IEEE Transactions on Wireless Communications | Citations: 162 | arXiv: 2309.00470 | DOI: 10.1109/twc.2024.3422794 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/twc.2024.3422794
 - PDF URL: https://arxiv.org/pdf/2309.00470
 - Code URL: https://github.com/aprilbian/ST_JSCC
@@ -64,10 +64,35 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Code URL: https://github.com/Ludan-daye/CSontrans
 - Summary: Surveys DeepJSCC, generative semantic communication, and task-oriented wireless transceiver architectures for 6G networks.
 
+### Feature Importance-Aware Deep Joint Source-Channel Coding for Computationally Efficient and Adjustable Image Transmission
+- Year: 2026 | Venue: IEEE Internet of Things Journal | Citations: 15 | arXiv: 2504.04758 | DOI: 10.1109/jiot.2026.3680582 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/jiot.2026.3680582
+- PDF URL: https://arxiv.org/pdf/2504.04758
+- Code URL: https://github.com/hansung-choi/FAJSCCv2
+- Summary: Uses axis-specialized operations and selective deformable self-attention so a single DeepJSCC model can independently scale encoder and decoder compute budgets.
+
+### DeepStream: Prototyping Deep Joint Source-Channel Coding for Real-Time Multimedia Transmissions
+- Year: 2026 | Venue: IEEE Transactions on Mobile Computing | Citations: 5 | arXiv: 2509.05971 | DOI: 10.1109/tmc.2026.3720407 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/tmc.2026.3720407
+- PDF URL: https://arxiv.org/pdf/2509.05971
+- Summary: Prototypes real-time OFDM DeepJSCC image and video transmission on software-defined radios using cross-subcarrier precoding and latency-aware progressive coding.
+
+### DeepGuard: Defending Deep Joint Source-Channel Coding Against Eavesdropping at Physical-Layer
+- Year: 2026 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 2 | arXiv: 2512.18715 | DOI: 10.1109/jsac.2026.3670338 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/jsac.2026.3670338
+- PDF URL: https://arxiv.org/pdf/2512.18715
+- Summary: Optimizes secret OFDM preamble perturbations to degrade eavesdropper DeepJSCC reconstruction while preserving legitimate receiver quality in over-the-air SDR tests.
+
+### ParaJSCC: A Parameterized Framework for Reusable Multimodal Joint Source–Channel Coding
+- Year: 2026 | Venue: ACM International Conference on Multimedia (ACM MM) | Citations: 2 | arXiv: 2608.15066 | DOI: 10.1145/3767308.3836537 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1145/3767308.3836537
+- PDF URL: https://arxiv.org/pdf/2608.15066
+- Summary: Encodes multimodal assets offline into quantized shared-private parameter packages for selective, low-latency wireless JSCC serving across heterogeneous receivers.
+
 ## Generative & Diffusion-Based JSCC
 
 ### Generative Joint Source-Channel Coding for Semantic Image Transmission
-- Year: 2023 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 268 | arXiv: 2211.13772 | DOI: 10.1109/jsac.2023.3288243 | Added: 2026-12-14
+- Year: 2023 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 269 | arXiv: 2211.13772 | DOI: 10.1109/jsac.2023.3288243 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jsac.2023.3288243
 - PDF URL: https://arxiv.org/pdf/2211.13772
 - Code URL: https://github.com/pyInvenio/generativejscc
@@ -88,18 +113,55 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Summary: Combines DeepJSCC with a receiver-side denoising diffusion model to recover high perceptual quality images at low SNR and bandwidth ratios.
 
 ### Semantics-Guided Diffusion for Deep Joint Source-Channel Coding in Wireless Image Transmission
-- Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 58 | arXiv: 2501.01138 | DOI: 10.1109/twc.2025.3591456 | Added: 2026-12-14
+- Year: 2025 | Venue: IEEE Transactions on Wireless Communications | Citations: 59 | arXiv: 2501.01138 | DOI: 10.1109/twc.2025.3591456 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/twc.2025.3591456
 - PDF URL: https://arxiv.org/pdf/2501.01138
 - Code URL: https://github.com/MauroZMJ/SGDJSCC
 - Summary: Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity.
 
 ### Diffusion-Aided Joint Source Channel Coding for High Realism Wireless Image Transmission
-- Year: 2025 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 45 | arXiv: 2404.17736 | DOI: 10.1109/tmlcn.2025.3628535 | Added: 2026-12-14
+- Year: 2025 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 47 | arXiv: 2404.17736 | DOI: 10.1109/tmlcn.2025.3628535 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/tmlcn.2025.3628535
 - PDF URL: https://arxiv.org/pdf/2404.17736
 - Code URL: https://github.com/mingyuyng/DiffJSCC
 - Summary: Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios.
+
+### SecDiff: Diffusion-Aided Secure Deep Joint Source-Channel Coding Against Adversarial Attacks
+- Year: 2026 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 16 | arXiv: 2511.01466 | DOI: 10.1109/jsac.2026.3669143 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/jsac.2026.3669143
+- PDF URL: https://arxiv.org/pdf/2511.01466
+- Summary: Introduces a plug-and-play pseudoinverse-guided diffusion decoding framework that counters subcarrier jamming and pilot spoofing in OFDM DeepJSCC.
+
+### DiT-JSCC: Rethinking Deep JSCC With Diffusion Transformers and Semantic Representations
+- Year: 2026 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 7 | arXiv: 2601.03112 | DOI: 10.1109/tccn.2026.3705826 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/tccn.2026.3705826
+- PDF URL: https://arxiv.org/pdf/2601.03112
+- Code URL: https://github.com/semcomm/DiTJSCC
+- Summary: Jointly trains a semantics-detail dual-branch JSCC encoder with a conditional Diffusion Transformer decoder and complexity-guided bandwidth allocation.
+
+### Cache-Enabled Generative Joint Source-Channel Coding for Evolving Semantic Communications
+- Year: 2026 | Venue: IEEE Transactions on Communications | Citations: 6 | arXiv: 2603.17702 | DOI: 10.1109/tcomm.2026.3735786 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/tcomm.2026.3735786
+- PDF URL: https://arxiv.org/pdf/2603.17702
+- Summary: Combines channel-aware SemanticStyleGAN inversion with a shared dynamic semantic cache to achieve ultra-low bandwidth ratios without end-to-end retraining.
+
+### Land-Then-Transport: A Flow Matching-Based Generative Decoder for Wireless Image Transmission
+- Year: 2026 | Venue: IEEE Transactions on Wireless Communications | Citations: 6 | arXiv: 2601.07512 | DOI: 10.1109/twc.2026.3710439 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/twc.2026.3710439
+- PDF URL: https://arxiv.org/pdf/2601.07512
+- Summary: Integrates AWGN, Rayleigh, and MIMO channel noise directly into a conditional flow-matching probability path for fast deterministic ODE generative decoding.
+
+### OSD-JSCC: Neural Joint Source-Channel Coding with One-Step Diffusion
+- Year: 2026 | Venue: arXiv | Citations: 3 | arXiv: 2611.06437 | DOI: 10.48550/arxiv.2611.06437 | Added: 2026-12-16
+- Paper URL: https://arxiv.org/abs/2611.06437
+- PDF URL: https://arxiv.org/pdf/2611.06437
+- Code URL: https://github.com/tangshunpu/OSD-JSCC
+- Summary: Predicts a stochastic diffusion state and semantic tokens from an SNR-adaptive JSCC decoder so a LoRA-adapted prior reconstructs images in a single diffusion step.
+
+### Diffusion Posterior Sampling with Channel Feedback for Adaptive Semantic Communication
+- Year: 2026 | Venue: International Conference on Communications | Citations: 1 | DOI: 10.1109/icc59461.2026.11587816 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/icc59461.2026.11587816
+- Summary: Pairs a lightweight feedback-guided linear encoder with training-free diffusion posterior sampling for channel- and rate-adaptive wireless image transmission.
 
 ## Distributed, Multi-User & NOMA JSCC
 
@@ -116,8 +178,14 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - PDF URL: https://arxiv.org/pdf/2403.10613
 - Summary: Extends DeepJSCC to half-duplex cooperative relay channels by jointly optimizing neural relay processing and destination decoding.
 
+### Generative AI Empowered Semantic Feature Multiple Access (SFMA) Over Wireless Networks
+- Year: 2025 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 31 | arXiv: 2412.20937 | DOI: 10.1109/tccn.2025.3529692 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/tccn.2025.3529692
+- PDF URL: https://arxiv.org/pdf/2412.20937
+- Summary: Superposes learned semantic features from multiple users over shared wireless resources with generative-assisted multi-user interference separation.
+
 ### Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information
-- Year: 2024 | Venue: IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN) | Citations: 18 | arXiv: 2310.04311 | DOI: 10.1109/icmlcn59089.2024.10625214 | Added: 2026-12-14
+- Year: 2024 | Venue: IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN) | Citations: 19 | arXiv: 2310.04311 | DOI: 10.1109/icmlcn59089.2024.10625214 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/icmlcn59089.2024.10625214
 - PDF URL: https://arxiv.org/pdf/2310.04311
 - Code URL: https://github.com/ipc-lab/deepjscc-wz
@@ -130,30 +198,41 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Code URL: https://github.com/ipc-lab/deepjscc-pnoma
 - Summary: Learns non-orthogonal multi-user DeepJSCC mappings that intentionally overlap user transmissions over a shared wireless channel.
 
+### Multi-Hop Deep Joint Source-Channel Coding With Deep Hash Distillation for Semantically Aligned Image Recovery
+- Year: 2026 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 3 | arXiv: 2510.06868 | DOI: 10.1109/icassp55912.2026.11462344 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/icassp55912.2026.11462344
+- PDF URL: https://arxiv.org/pdf/2510.06868
+- Summary: Combines multi-hop DeepJSCC with deep hash distillation cosine alignment to suppress cumulative noise distortion across relay hops.
+
+### Joint Source-Channel Coding for Task-Oriented Broadcast Communications: An Information Bottleneck Approach With Rate Splitting
+- Year: 2026 | Venue: IEEE Transactions on Wireless Communications | Citations: 2 | DOI: 10.1109/twc.2026.3671290 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/twc.2026.3671290
+- Summary: Maps shared and private task-oriented information bottleneck features onto Marton rate-splitting codewords for multi-user broadcast inference.
+
 ## Nonlinear Transform & Digital-Modulation JSCC
 
 ### Nonlinear Transform Source-Channel Coding for Semantic Communications
-- Year: 2022 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 478 | arXiv: 2112.10961 | DOI: 10.1109/jsac.2022.3180802 | Added: 2026-12-14
+- Year: 2022 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 481 | arXiv: 2112.10961 | DOI: 10.1109/jsac.2022.3180802 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jsac.2022.3180802
 - PDF URL: https://arxiv.org/pdf/2112.10961
 - Code URL: https://github.com/wsxtyrdd/NTSCC_JSAC22
 - Summary: Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
 
 ### DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding
-- Year: 2022 | Venue: IEEE Journal on Selected Areas in Information Theory | Citations: 203 | arXiv: 2111.13042 | DOI: 10.1109/jsait.2022.3231042 | Added: 2026-12-14
+- Year: 2022 | Venue: IEEE Journal on Selected Areas in Information Theory | Citations: 204 | arXiv: 2111.13042 | DOI: 10.1109/jsait.2022.3231042 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jsait.2022.3231042
 - PDF URL: https://arxiv.org/pdf/2111.13042
 - Summary: Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.
 
 ### Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation
-- Year: 2023 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 175 | arXiv: 2209.10382 | DOI: 10.1109/jsac.2023.3288252 | Added: 2026-12-14
+- Year: 2023 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 176 | arXiv: 2209.10382 | DOI: 10.1109/jsac.2023.3288252 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jsac.2023.3288252
 - PDF URL: https://arxiv.org/pdf/2209.10382
 - Code URL: https://github.com/SongjieXie/Discrete-TaskOriented-JSCC
 - Summary: Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.
 
 ### Joint Source-Channel Coding for Channel-Adaptive Digital Semantic Communications
-- Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 107 | arXiv: 2311.08146 | DOI: 10.1109/tccn.2024.3422496 | Added: 2026-12-14
+- Year: 2024 | Venue: IEEE Transactions on Cognitive Communications and Networking | Citations: 108 | arXiv: 2311.08146 | DOI: 10.1109/tccn.2024.3422496 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/tccn.2024.3422496
 - PDF URL: https://arxiv.org/pdf/2311.08146
 - Summary: Combines discrete constellation mapping with SNR-adaptive modulation selection for digital DeepJSCC over fading channels.
@@ -164,9 +243,21 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - Code URL: https://github.com/jianhao-huang-aca/D2JSCC
 - Summary: Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints.
 
+### BitSemCom: A Bit-Level Semantic Communication Framework With Learnable Probabilistic Mapping
+- Year: 2026 | Venue: IEEE Communications Letters | Citations: 2 | arXiv: 2510.26225 | DOI: 10.1109/lcomm.2026.3706984 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/lcomm.2026.3706984
+- PDF URL: https://arxiv.org/pdf/2510.26225
+- Code URL: https://github.com/bhzhs/BitSemCom
+- Summary: Uses a Gumbel-Softmax learnable probabilistic bit mapper for end-to-end differentiable, modulation-agnostic digital JSCC over noisy channels.
+
+### Multi-Reference Nonlinear Transform Source-Channel Coding for Wireless Image Semantic Transmission
+- Year: 2026 | Venue: IEEE Wireless Communications and Networking Conference | Citations: 2 | DOI: 10.1109/wcnc65185.2026.11555397 | Added: 2026-12-16
+- Paper URL: https://doi.org/10.1109/wcnc65185.2026.11555397
+- Summary: Extends NTSCC with checkerboard spatial and grouped channel-wise context entropy modeling to improve variable-rate bandwidth allocation.
+
 ## Open-Source Repositories
 
-- NVlabs/sionna (NVlabs/sionna) | Stars: 1752 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated open-source library for physical-layer wireless communication research.
+- NVlabs/sionna (NVlabs/sionna) | Stars: 1757 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated open-source library for physical-layer wireless communication research.
 - KeYang8/WITT (KeYang8/WITT) | Stars: 215 | Category: Paper Implementations | URL: https://github.com/KeYang8/WITT | Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
 - semcomm/SwinJSCC (semcomm/SwinJSCC) | Stars: 214 | Category: Paper Implementations | URL: https://github.com/semcomm/SwinJSCC | Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.
 - wsxtyrdd/NTSCC_JSAC22 (wsxtyrdd/NTSCC_JSAC22) | Stars: 110 | Category: Paper Implementations | URL: https://github.com/wsxtyrdd/NTSCC_JSAC22 | Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
@@ -177,8 +268,12 @@ Curated research papers, benchmarks, and open-source repositories on Deep Joint 
 - aprilbian/ST_JSCC (aprilbian/ST_JSCC) | Stars: 49 | Category: Paper Implementations | URL: https://github.com/aprilbian/ST_JSCC | Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding.
 - ipc-lab/deepjscc-noma (ipc-lab/deepjscc-noma) | Stars: 34 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-noma | Official implementation of Distributed Deep Joint Source-Channel Coding over a Multiple Access Channel.
 - ipc-lab/deepjscc-wz (ipc-lab/deepjscc-wz) | Stars: 26 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-wz | Official implementation of Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information.
+- semcomm/DiTJSCC (semcomm/DiTJSCC) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/semcomm/DiTJSCC | Jointly trains a semantics-detail dual-branch JSCC encoder with a conditional Diffusion Transformer decoder and complexity-guided bandwidth allocation.
 - ipc-lab/deepjscc-diffusion (ipc-lab/deepjscc-diffusion) | Stars: 16 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-diffusion | Official implementation of High Perceptual Quality Wireless Image Delivery with Denoising Diffusion Models.
 - ipc-lab/deepJSCC-feedback (ipc-lab/deepJSCC-feedback) | Stars: 15 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepJSCC-feedback | Official implementation of DeepJSCC-f for wireless image transmission with channel feedback.
+- tangshunpu/OSD-JSCC (tangshunpu/OSD-JSCC) | Stars: 12 | Category: Paper Implementations | URL: https://github.com/tangshunpu/OSD-JSCC | Predicts a stochastic diffusion state and semantic tokens from an SNR-adaptive JSCC decoder so a LoRA-adapted prior reconstructs images in a single diffusion step.
+- hansung-choi/FAJSCCv2 (hansung-choi/FAJSCCv2) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/hansung-choi/FAJSCCv2 | Uses axis-specialized operations and selective deformable self-attention so a single DeepJSCC model can independently scale encoder and decoder compute budgets.
+- bhzhs/BitSemCom (bhzhs/BitSemCom) | Stars: 4 | Category: Paper Implementations | URL: https://github.com/bhzhs/BitSemCom | Uses a Gumbel-Softmax learnable probabilistic bit mapper for end-to-end differentiable, modulation-agnostic digital JSCC over noisy channels.
 - jianhao-huang-aca/D2JSCC (jianhao-huang-aca/D2JSCC) | Stars: 4 | Category: Paper Implementations | URL: https://github.com/jianhao-huang-aca/D2JSCC | Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints.
 - vale817/DeepJSCC (vale817/DeepJSCC) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/vale817/DeepJSCC | Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
 - ipc-lab/deepjscc-pnoma (ipc-lab/deepjscc-pnoma) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/ipc-lab/deepjscc-pnoma | Official code for Learning to Interfere in Non-Orthogonal Multiple-Access Joint Source-Channel Coding (IEEE TWC 2026).

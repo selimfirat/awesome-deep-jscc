@@ -1,6 +1,6 @@
 # Awesome DeepJSCC
 
-> Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications. Maintained at https://github.com/selimfirat/awesome-deep-jscc (22 papers, 20 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications. Maintained at https://github.com/selimfirat/awesome-deep-jscc (37 papers, 24 open-source repositories; updated 2026-12-16).
 
 ## Machine-Readable Endpoints
 
@@ -14,10 +14,10 @@
 
 ## Taxonomy & Scope
 
-- **Foundational DeepJSCC & Adaptive Architectures**: 8 papers
-- **Generative & Diffusion-Based JSCC**: 5 papers
-- **Distributed, Multi-User & NOMA JSCC**: 4 papers
-- **Nonlinear Transform & Digital-Modulation JSCC**: 5 papers
+- **Foundational DeepJSCC & Adaptive Architectures**: 12 papers
+- **Generative & Diffusion-Based JSCC**: 11 papers
+- **Distributed, Multi-User & NOMA JSCC**: 7 papers
+- **Nonlinear Transform & Digital-Modulation JSCC**: 7 papers
 
 Inclusion criteria:
 - End-to-end neural joint source-channel coding (DeepJSCC) for images, video, text, and multimodal data
@@ -27,20 +27,20 @@ Inclusion criteria:
 
 ## Highest-Cited Papers
 
-- [Deep Joint Source-Channel Coding for Wireless Image Transmission](https://doi.org/10.1109/tccn.2019.2919300) (2019, IEEE Transactions on Cognitive Communications and Networking, 2009 citations): Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
-- [DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback](https://doi.org/10.1109/jsait.2020.2987203) (2020, IEEE Journal on Selected Areas in Information Theory, 612 citations): Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.
-- [Deep Learning for Joint Source-Channel Coding of Text](https://doi.org/10.1109/icassp.2018.8461983) (2018, IEEE International Conference on Acoustics Speech and Signal Processing, 553 citations): Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.
-- [Nonlinear Transform Source-Channel Coding for Semantic Communications](https://doi.org/10.1109/jsac.2022.3180802) (2022, IEEE Journal on Selected Areas in Communications, 478 citations): Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
-- [SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding](https://doi.org/10.1109/tccn.2024.3424842) (2024, IEEE Transactions on Cognitive Communications and Networking, 360 citations): Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.
-- [WITT: A Wireless Image Transmission Transformer for Semantic Communications](https://doi.org/10.1109/icassp49357.2023.10094735) (2023, IEEE International Conference on Acoustics Speech and Signal Processing, 294 citations): Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
-- [Generative Joint Source-Channel Coding for Semantic Image Transmission](https://doi.org/10.1109/jsac.2023.3288243) (2023, IEEE Journal on Selected Areas in Communications, 268 citations): Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.
+- [Deep Joint Source-Channel Coding for Wireless Image Transmission](https://doi.org/10.1109/tccn.2019.2919300) (2019, IEEE Transactions on Cognitive Communications and Networking, 2022 citations): Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.
+- [DeepJSCC- f: Deep Joint Source-Channel Coding of Images With Feedback](https://doi.org/10.1109/jsait.2020.2987203) (2020, IEEE Journal on Selected Areas in Information Theory, 614 citations): Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.
+- [Deep Learning for Joint Source-Channel Coding of Text](https://doi.org/10.1109/icassp.2018.8461983) (2018, IEEE International Conference on Acoustics Speech and Signal Processing, 555 citations): Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.
+- [Nonlinear Transform Source-Channel Coding for Semantic Communications](https://doi.org/10.1109/jsac.2022.3180802) (2022, IEEE Journal on Selected Areas in Communications, 481 citations): Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.
+- [SwinJSCC: Taming Swin Transformer for Deep Joint Source-Channel Coding](https://doi.org/10.1109/tccn.2024.3424842) (2024, IEEE Transactions on Cognitive Communications and Networking, 363 citations): Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.
+- [WITT: A Wireless Image Transmission Transformer for Semantic Communications](https://doi.org/10.1109/icassp49357.2023.10094735) (2023, IEEE International Conference on Acoustics Speech and Signal Processing, 295 citations): Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
+- [Generative Joint Source-Channel Coding for Semantic Image Transmission](https://doi.org/10.1109/jsac.2023.3288243) (2023, IEEE Journal on Selected Areas in Communications, 269 citations): Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.
 - [CDDM: Channel Denoising Diffusion Models for Wireless Semantic Communications](https://doi.org/10.1109/twc.2024.3379244) (2024, IEEE Transactions on Wireless Communications, 236 citations): Inserts a channel-noise-aware denoising diffusion module after Rayleigh and AWGN equalization to clean received JSCC latent representations.
-- [DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding](https://doi.org/10.1109/jsait.2022.3231042) (2022, IEEE Journal on Selected Areas in Information Theory, 203 citations): Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.
-- [Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation](https://doi.org/10.1109/jsac.2023.3288252) (2023, IEEE Journal on Selected Areas in Communications, 175 citations): Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.
+- [DeepJSCC-Q: Constellation Constrained Deep Joint Source-Channel Coding](https://doi.org/10.1109/jsait.2022.3231042) (2022, IEEE Journal on Selected Areas in Information Theory, 204 citations): Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.
+- [Robust Information Bottleneck for Task-Oriented Communication With Digital Modulation](https://doi.org/10.1109/jsac.2023.3288252) (2023, IEEE Journal on Selected Areas in Communications, 176 citations): Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.
 
 ## Top Open-Source Repositories
 
-- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits & Frameworks): GPU-accelerated open-source library for physical-layer wireless communication research.
+- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1757 stars, Simulation Toolkits & Frameworks): GPU-accelerated open-source library for physical-layer wireless communication research.
 - [KeYang8/WITT](https://github.com/KeYang8/WITT) (215 stars, Paper Implementations): Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.
 - [semcomm/SwinJSCC](https://github.com/semcomm/SwinJSCC) (214 stars, Paper Implementations): Official implementation of SwinJSCC for SNR- and rate-adaptive Transformer-based DeepJSCC.
 - [wsxtyrdd/NTSCC_JSAC22](https://github.com/wsxtyrdd/NTSCC_JSAC22) (110 stars, Paper Implementations): Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.

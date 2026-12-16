@@ -108,6 +108,18 @@
     "star_delta": 0
   },
   {
+    "slug": "semcomm/DiTJSCC",
+    "url": "https://github.com/semcomm/DiTJSCC",
+    "stars": 18,
+    "stars_human": "18",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2601.03112",
+    "paper_name": "DiT-JSCC",
+    "paper_url": "https://doi.org/10.1109/tccn.2026.3705826",
+    "description": "Jointly trains a semantics-detail dual-branch JSCC encoder with a conditional Diffusion Transformer decoder and complexity-guided bandwidth allocation.",
+    "star_delta": 0
+  },
+  {
     "slug": "ipc-lab/deepjscc-diffusion",
     "url": "https://github.com/ipc-lab/deepjscc-diffusion",
     "stars": 16,
@@ -129,6 +141,42 @@
     "paper_name": "DeepJSCC-f",
     "paper_url": "https://doi.org/10.1109/jsait.2020.2987203",
     "description": "Official implementation of DeepJSCC-f for wireless image transmission with channel feedback.",
+    "star_delta": 0
+  },
+  {
+    "slug": "tangshunpu/OSD-JSCC",
+    "url": "https://github.com/tangshunpu/OSD-JSCC",
+    "stars": 12,
+    "stars_human": "12",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2611.06437",
+    "paper_name": "OSD-JSCC",
+    "paper_url": "https://arxiv.org/abs/2611.06437",
+    "description": "Predicts a stochastic diffusion state and semantic tokens from an SNR-adaptive JSCC decoder so a LoRA-adapted prior reconstructs images in a single diffusion step.",
+    "star_delta": 0
+  },
+  {
+    "slug": "hansung-choi/FAJSCCv2",
+    "url": "https://github.com/hansung-choi/FAJSCCv2",
+    "stars": 7,
+    "stars_human": "7",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2504.04758",
+    "paper_name": "FAJSCC",
+    "paper_url": "https://doi.org/10.1109/jiot.2026.3680582",
+    "description": "Uses axis-specialized operations and selective deformable self-attention so a single DeepJSCC model can independently scale encoder and decoder compute budgets.",
+    "star_delta": 0
+  },
+  {
+    "slug": "bhzhs/BitSemCom",
+    "url": "https://github.com/bhzhs/BitSemCom",
+    "stars": 4,
+    "stars_human": "4",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2510.26225",
+    "paper_name": "BitSemCom",
+    "paper_url": "https://doi.org/10.1109/lcomm.2026.3706984",
+    "description": "Uses a Gumbel-Softmax learnable probabilistic bit mapper for end-to-end differentiable, modulation-agnostic digital JSCC over noisy channels.",
     "star_delta": 0
   },
   {
@@ -218,14 +266,14 @@
   {
     "slug": "NVlabs/sionna",
     "url": "https://github.com/NVlabs/sionna",
-    "stars": 1752,
+    "stars": 1757,
     "stars_human": "1.8k",
     "category": "Simulation Toolkits & Frameworks",
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
     "description": "GPU-accelerated open-source library for physical-layer wireless communication research.",
-    "star_delta": 0
+    "star_delta": 5
   },
   {
     "slug": "ipc-lab/kaira",

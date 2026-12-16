@@ -9,8 +9,8 @@
       "Denız Gündüz"
     ],
     "year": 2019,
-    "citations": 2009,
-    "citations_per_year": 251.1,
+    "citations": 2022,
+    "citations_per_year": 252.8,
     "venue": "IEEE Transactions on Cognitive Communications and Networking",
     "arxiv_id": "1809.01733",
     "doi": "10.1109/tccn.2019.2919300",
@@ -21,7 +21,7 @@
     "summary": "Introduces convolutional DeepJSCC mapping pixels directly to complex channel symbols without separate compression or channel codes.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 13
   },
   {
     "key": "arxiv:1911.11174",
@@ -32,8 +32,8 @@
       "Denız Gündüz"
     ],
     "year": 2020,
-    "citations": 612,
-    "citations_per_year": 87.4,
+    "citations": 614,
+    "citations_per_year": 87.7,
     "venue": "IEEE Journal on Selected Areas in Information Theory",
     "arxiv_id": "1911.11174",
     "doi": "10.1109/jsait.2020.2987203",
@@ -44,7 +44,7 @@
     "summary": "Uses noisy or noiseless channel output feedback across layered transmissions to refine wireless image reconstruction.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 2
   },
   {
     "key": "arxiv:1802.06832",
@@ -56,8 +56,8 @@
       "Andrea J. Goldsmith"
     ],
     "year": 2018,
-    "citations": 553,
-    "citations_per_year": 61.4,
+    "citations": 555,
+    "citations_per_year": 61.7,
     "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
     "arxiv_id": "1802.06832",
     "doi": "10.1109/icassp.2018.8461983",
@@ -68,7 +68,7 @@
     "summary": "Applies sequence-to-sequence neural encoders and decoders to preserve sentence semantics over erasure and noisy channels.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 2
   },
   {
     "key": "arxiv:2308.09361",
@@ -83,8 +83,8 @@
       "Ping Zhang"
     ],
     "year": 2024,
-    "citations": 360,
-    "citations_per_year": 120.0,
+    "citations": 363,
+    "citations_per_year": 121.0,
     "venue": "IEEE Transactions on Cognitive Communications and Networking",
     "arxiv_id": "2308.09361",
     "doi": "10.1109/tccn.2024.3424842",
@@ -95,7 +95,7 @@
     "summary": "Adapts Swin Transformer backbones with SNR- and rate-modulation modules for single-model variable-rate DeepJSCC.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 3
   },
   {
     "key": "arxiv:2211.00937",
@@ -110,8 +110,8 @@
       "Ping Zhang"
     ],
     "year": 2023,
-    "citations": 294,
-    "citations_per_year": 73.5,
+    "citations": 295,
+    "citations_per_year": 73.8,
     "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
     "arxiv_id": "2211.00937",
     "doi": "10.1109/icassp49357.2023.10094735",
@@ -122,7 +122,7 @@
     "summary": "Uses hierarchical Swin Transformer blocks with spatial channel modulation for SNR-adaptive wireless image transmission.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2309.00470",
@@ -136,8 +136,8 @@
       "Denız Gündüz"
     ],
     "year": 2024,
-    "citations": 161,
-    "citations_per_year": 53.7,
+    "citations": 162,
+    "citations_per_year": 54.0,
     "venue": "IEEE Transactions on Wireless Communications",
     "arxiv_id": "2309.00470",
     "doi": "10.1109/twc.2024.3422794",
@@ -148,7 +148,7 @@
     "summary": "Adapts vision-transformer DeepJSCC encoders and decoders to arbitrary MIMO channel matrices via spatial multiplexing and SVD precoding.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2409.17557",
@@ -204,6 +204,113 @@
     "citation_delta": 0
   },
   {
+    "key": "arxiv:2504.04758",
+    "short_name": "FAJSCC",
+    "title": "Feature Importance-Aware Deep Joint Source-Channel Coding for Computationally Efficient and Adjustable Image Transmission",
+    "authors": [
+      "H M Choi",
+      "Daewon Seo"
+    ],
+    "year": 2026,
+    "citations": 15,
+    "citations_per_year": 15.0,
+    "venue": "IEEE Internet of Things Journal",
+    "arxiv_id": "2504.04758",
+    "doi": "10.1109/jiot.2026.3680582",
+    "url": "https://doi.org/10.1109/jiot.2026.3680582",
+    "pdf_url": "https://arxiv.org/pdf/2504.04758",
+    "code_url": "https://github.com/hansung-choi/FAJSCCv2",
+    "category": "Foundational DeepJSCC & Adaptive Architectures",
+    "summary": "Uses axis-specialized operations and selective deformable self-attention so a single DeepJSCC model can independently scale encoder and decoder compute budgets.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2509.05971",
+    "short_name": "DeepStream",
+    "title": "DeepStream: Prototyping Deep Joint Source-Channel Coding for Real-Time Multimedia Transmissions",
+    "authors": [
+      "Kaiyi Chi",
+      "Yinghui He",
+      "Qianqian Yang",
+      "Zhiping Jiang",
+      "Yuanchao Shu",
+      "Zhiqin Wang",
+      "Jun Luo",
+      "Jiming Chen"
+    ],
+    "year": 2026,
+    "citations": 5,
+    "citations_per_year": 5.0,
+    "venue": "IEEE Transactions on Mobile Computing",
+    "arxiv_id": "2509.05971",
+    "doi": "10.1109/tmc.2026.3720407",
+    "url": "https://doi.org/10.1109/tmc.2026.3720407",
+    "pdf_url": "https://arxiv.org/pdf/2509.05971",
+    "code_url": "",
+    "category": "Foundational DeepJSCC & Adaptive Architectures",
+    "summary": "Prototypes real-time OFDM DeepJSCC image and video transmission on software-defined radios using cross-subcarrier precoding and latency-aware progressive coding.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2512.18715",
+    "short_name": "DeepGuard",
+    "title": "DeepGuard: Defending Deep Joint Source-Channel Coding Against Eavesdropping at Physical-Layer",
+    "authors": [
+      "Kaiyi Chi",
+      "Yinghui He",
+      "Qianqian Yang",
+      "Yuanchao Shu",
+      "Zhiqin Wang",
+      "Jun Luo",
+      "Jiming Chen"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": "2512.18715",
+    "doi": "10.1109/jsac.2026.3670338",
+    "url": "https://doi.org/10.1109/jsac.2026.3670338",
+    "pdf_url": "https://arxiv.org/pdf/2512.18715",
+    "code_url": "",
+    "category": "Foundational DeepJSCC & Adaptive Architectures",
+    "summary": "Optimizes secret OFDM preamble perturbations to degrade eavesdropper DeepJSCC reconstruction while preserving legitimate receiver quality in over-the-air SDR tests.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2608.15066",
+    "short_name": "ParaJSCC",
+    "title": "ParaJSCC: A Parameterized Framework for Reusable Multimodal Joint Source–Channel Coding",
+    "authors": [
+      "Kemi Chen",
+      "Mingkai Chen",
+      "Youjia Chen",
+      "Qian Liu",
+      "Wei Gao",
+      "Tiesong Zhao"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "arxiv_id": "2608.15066",
+    "doi": "10.1145/3767308.3836537",
+    "url": "https://doi.org/10.1145/3767308.3836537",
+    "pdf_url": "https://arxiv.org/pdf/2608.15066",
+    "code_url": "",
+    "category": "Foundational DeepJSCC & Adaptive Architectures",
+    "summary": "Encodes multimodal assets offline into quantized shared-private parameter packages for selective, low-latency wireless JSCC serving across heterogeneous receivers.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
     "key": "arxiv:2211.13772",
     "short_name": "Generative-JSCC",
     "title": "Generative Joint Source-Channel Coding for Semantic Image Transmission",
@@ -214,8 +321,8 @@
       "Denız Gündüz"
     ],
     "year": 2023,
-    "citations": 268,
-    "citations_per_year": 67.0,
+    "citations": 269,
+    "citations_per_year": 67.2,
     "venue": "IEEE Journal on Selected Areas in Communications",
     "arxiv_id": "2211.13772",
     "doi": "10.1109/jsac.2023.3288243",
@@ -226,7 +333,7 @@
     "summary": "Uses pretrained generative models at the receiver to improve perceptual fidelity of JSCC reconstructions under severe noise.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2309.08895",
@@ -296,8 +403,8 @@
       "Denız Gündüz"
     ],
     "year": 2025,
-    "citations": 58,
-    "citations_per_year": 29.0,
+    "citations": 59,
+    "citations_per_year": 29.5,
     "venue": "IEEE Transactions on Wireless Communications",
     "arxiv_id": "2501.01138",
     "doi": "10.1109/twc.2025.3591456",
@@ -308,7 +415,7 @@
     "summary": "Conditions receiver-side diffusion reconstruction on transmitted semantic guidance and noisy DeepJSCC features to improve low-SNR fidelity.",
     "date_added": "2026-12-14",
     "is_core_seed": false,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2404.17736",
@@ -321,8 +428,8 @@
       "Hun-Seok Kim"
     ],
     "year": 2025,
-    "citations": 45,
-    "citations_per_year": 22.5,
+    "citations": 47,
+    "citations_per_year": 23.5,
     "venue": "IEEE Transactions on Machine Learning in Communications and Networking",
     "arxiv_id": "2404.17736",
     "doi": "10.1109/tmlcn.2025.3628535",
@@ -333,6 +440,164 @@
     "summary": "Conditions a pretrained latent diffusion model on DeepJSCC channel outputs to improve perceptual realism at low channel bandwidth ratios.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
+    "citation_delta": 2
+  },
+  {
+    "key": "arxiv:2511.01466",
+    "short_name": "SecDiff",
+    "title": "SecDiff: Diffusion-Aided Secure Deep Joint Source-Channel Coding Against Adversarial Attacks",
+    "authors": [
+      "Changyuan Zhao",
+      "Jiacheng Wang",
+      "Ruichen Zhang",
+      "Dusit Tao Niyato",
+      "Hongyang Du",
+      "Zehui Xiong",
+      "Dong In Kim",
+      "Ping Zhang"
+    ],
+    "year": 2026,
+    "citations": 16,
+    "citations_per_year": 16.0,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": "2511.01466",
+    "doi": "10.1109/jsac.2026.3669143",
+    "url": "https://doi.org/10.1109/jsac.2026.3669143",
+    "pdf_url": "https://arxiv.org/pdf/2511.01466",
+    "code_url": "",
+    "category": "Generative & Diffusion-Based JSCC",
+    "summary": "Introduces a plug-and-play pseudoinverse-guided diffusion decoding framework that counters subcarrier jamming and pilot spoofing in OFDM DeepJSCC.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2601.03112",
+    "short_name": "DiT-JSCC",
+    "title": "DiT-JSCC: Rethinking Deep JSCC With Diffusion Transformers and Semantic Representations",
+    "authors": [
+      "Kailin Tan",
+      "Jincheng Dai",
+      "Sixian Wang",
+      "Guo Sheng Lu",
+      "Shuo Shao",
+      "Kai Niu",
+      "Wenjun Zhang",
+      "Ping Zhang"
+    ],
+    "year": 2026,
+    "citations": 7,
+    "citations_per_year": 7.0,
+    "venue": "IEEE Transactions on Cognitive Communications and Networking",
+    "arxiv_id": "2601.03112",
+    "doi": "10.1109/tccn.2026.3705826",
+    "url": "https://doi.org/10.1109/tccn.2026.3705826",
+    "pdf_url": "https://arxiv.org/pdf/2601.03112",
+    "code_url": "https://github.com/semcomm/DiTJSCC",
+    "category": "Generative & Diffusion-Based JSCC",
+    "summary": "Jointly trains a semantics-detail dual-branch JSCC encoder with a conditional Diffusion Transformer decoder and complexity-guided bandwidth allocation.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2603.17702",
+    "short_name": "CAGI-JSCC",
+    "title": "Cache-Enabled Generative Joint Source-Channel Coding for Evolving Semantic Communications",
+    "authors": [
+      "Shunpu Tang",
+      "Qianqian Yang",
+      "Jihong Park",
+      "Zhaoyang Zhang",
+      "Kaibin Huang",
+      "Denız Gündüz"
+    ],
+    "year": 2026,
+    "citations": 6,
+    "citations_per_year": 6.0,
+    "venue": "IEEE Transactions on Communications",
+    "arxiv_id": "2603.17702",
+    "doi": "10.1109/tcomm.2026.3735786",
+    "url": "https://doi.org/10.1109/tcomm.2026.3735786",
+    "pdf_url": "https://arxiv.org/pdf/2603.17702",
+    "code_url": "",
+    "category": "Generative & Diffusion-Based JSCC",
+    "summary": "Combines channel-aware SemanticStyleGAN inversion with a shared dynamic semantic cache to achieve ultra-low bandwidth ratios without end-to-end retraining.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2601.07512",
+    "short_name": "Land-Then-Transport",
+    "title": "Land-Then-Transport: A Flow Matching-Based Generative Decoder for Wireless Image Transmission",
+    "authors": [
+      "Jingwen Fu",
+      "Ming Xiao",
+      "Mikael Skoglund",
+      "Dong In Kim"
+    ],
+    "year": 2026,
+    "citations": 6,
+    "citations_per_year": 6.0,
+    "venue": "IEEE Transactions on Wireless Communications",
+    "arxiv_id": "2601.07512",
+    "doi": "10.1109/twc.2026.3710439",
+    "url": "https://doi.org/10.1109/twc.2026.3710439",
+    "pdf_url": "https://arxiv.org/pdf/2601.07512",
+    "code_url": "",
+    "category": "Generative & Diffusion-Based JSCC",
+    "summary": "Integrates AWGN, Rayleigh, and MIMO channel noise directly into a conditional flow-matching probability path for fast deterministic ODE generative decoding.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2611.06437",
+    "short_name": "OSD-JSCC",
+    "title": "OSD-JSCC: Neural Joint Source-Channel Coding with One-Step Diffusion",
+    "authors": [
+      "Shunpu Tang",
+      "Qianqian Yang"
+    ],
+    "year": 2026,
+    "citations": 3,
+    "citations_per_year": 3.0,
+    "venue": "arXiv",
+    "arxiv_id": "2611.06437",
+    "doi": "10.48550/arxiv.2611.06437",
+    "url": "https://arxiv.org/abs/2611.06437",
+    "pdf_url": "https://arxiv.org/pdf/2611.06437",
+    "code_url": "https://github.com/tangshunpu/OSD-JSCC",
+    "category": "Generative & Diffusion-Based JSCC",
+    "summary": "Predicts a stochastic diffusion state and semantic tokens from an SNR-adaptive JSCC decoder so a LoRA-adapted prior reconstructs images in a single diffusion step.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/icc59461.2026.11587816",
+    "short_name": "FPS-SemCom",
+    "title": "Diffusion Posterior Sampling with Channel Feedback for Adaptive Semantic Communication",
+    "authors": [
+      "Bingxuan Xu",
+      "Haotian Wu",
+      "Xiaodong Xu",
+      "Denız Gündüz"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "International Conference on Communications",
+    "arxiv_id": null,
+    "doi": "10.1109/icc59461.2026.11587816",
+    "url": "https://doi.org/10.1109/icc59461.2026.11587816",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Generative & Diffusion-Based JSCC",
+    "summary": "Pairs a lightweight feedback-guided linear encoder with training-free diffusion posterior sampling for channel- and rate-adaptive wireless image transmission.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
     "citation_delta": 0
   },
   {
@@ -386,6 +651,34 @@
     "citation_delta": 0
   },
   {
+    "key": "arxiv:2412.20937",
+    "short_name": "SFMA",
+    "title": "Generative AI Empowered Semantic Feature Multiple Access (SFMA) Over Wireless Networks",
+    "authors": [
+      "Jiaxiang Wang",
+      "Yinchao Yang",
+      "Zhaohui Yang",
+      "Chongwen Huang",
+      "Mingzhe Chen",
+      "Zhaoyang Zhang",
+      "Mohammad Shikh‐Bahaei"
+    ],
+    "year": 2025,
+    "citations": 31,
+    "citations_per_year": 15.5,
+    "venue": "IEEE Transactions on Cognitive Communications and Networking",
+    "arxiv_id": "2412.20937",
+    "doi": "10.1109/tccn.2025.3529692",
+    "url": "https://doi.org/10.1109/tccn.2025.3529692",
+    "pdf_url": "https://arxiv.org/pdf/2412.20937",
+    "code_url": "",
+    "category": "Distributed, Multi-User & NOMA JSCC",
+    "summary": "Superposes learned semantic features from multiple users over shared wireless resources with generative-assisted multi-user interference separation.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
     "key": "arxiv:2310.04311",
     "short_name": "DeepJSCC-WZ",
     "title": "Distributed Deep Joint Source-Channel Coding with Decoder-Only Side Information",
@@ -396,8 +689,8 @@
       "Elza Erkip"
     ],
     "year": 2024,
-    "citations": 18,
-    "citations_per_year": 6.0,
+    "citations": 19,
+    "citations_per_year": 6.3,
     "venue": "IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)",
     "arxiv_id": "2310.04311",
     "doi": "10.1109/icmlcn59089.2024.10625214",
@@ -408,7 +701,7 @@
     "summary": "Exploits correlated image side information available only at the receiver using cross-attention DeepJSCC decoding.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2504.03690",
@@ -435,6 +728,58 @@
     "citation_delta": 0
   },
   {
+    "key": "arxiv:2510.06868",
+    "short_name": "Multi-Hop DHD-JSCC",
+    "title": "Multi-Hop Deep Joint Source-Channel Coding With Deep Hash Distillation for Semantically Aligned Image Recovery",
+    "authors": [
+      "Didrik Bergström",
+      "Denız Gündüz",
+      "Onur Günlü"
+    ],
+    "year": 2026,
+    "citations": 3,
+    "citations_per_year": 3.0,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "arxiv_id": "2510.06868",
+    "doi": "10.1109/icassp55912.2026.11462344",
+    "url": "https://doi.org/10.1109/icassp55912.2026.11462344",
+    "pdf_url": "https://arxiv.org/pdf/2510.06868",
+    "code_url": "",
+    "category": "Distributed, Multi-User & NOMA JSCC",
+    "summary": "Combines multi-hop DeepJSCC with deep hash distillation cosine alignment to suppress cumulative noise distortion across relay hops.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/twc.2026.3671290",
+    "short_name": "Broadcast IB-JSCC",
+    "title": "Joint Source-Channel Coding for Task-Oriented Broadcast Communications: An Information Bottleneck Approach With Rate Splitting",
+    "authors": [
+      "Youlong Wu",
+      "Jingfeng Huang",
+      "Yuanming Shi",
+      "Shuai Ma",
+      "Kai Niu",
+      "Meixia Tao",
+      "Khaled B. Letaief"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "IEEE Transactions on Wireless Communications",
+    "arxiv_id": null,
+    "doi": "10.1109/twc.2026.3671290",
+    "url": "https://doi.org/10.1109/twc.2026.3671290",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Distributed, Multi-User & NOMA JSCC",
+    "summary": "Maps shared and private task-oriented information bottleneck features onto Marton rate-splitting codewords for multi-user broadcast inference.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
     "key": "arxiv:2112.10961",
     "short_name": "NTSCC",
     "title": "Nonlinear Transform Source-Channel Coding for Semantic Communications",
@@ -448,8 +793,8 @@
       "Ping Zhang"
     ],
     "year": 2022,
-    "citations": 478,
-    "citations_per_year": 95.6,
+    "citations": 481,
+    "citations_per_year": 96.2,
     "venue": "IEEE Journal on Selected Areas in Communications",
     "arxiv_id": "2112.10961",
     "doi": "10.1109/jsac.2022.3180802",
@@ -460,7 +805,7 @@
     "summary": "Couples learned nonlinear analysis transforms with entropy-guided variable-length JSCC allocation across image regions.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 3
   },
   {
     "key": "arxiv:2111.13042",
@@ -473,8 +818,8 @@
       "Denız Gündüz"
     ],
     "year": 2022,
-    "citations": 203,
-    "citations_per_year": 40.6,
+    "citations": 204,
+    "citations_per_year": 40.8,
     "venue": "IEEE Journal on Selected Areas in Information Theory",
     "arxiv_id": "2111.13042",
     "doi": "10.1109/jsait.2022.3231042",
@@ -485,7 +830,7 @@
     "summary": "Constrains DeepJSCC channel inputs to finite digital constellations compatible with standard RF hardware.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2209.10382",
@@ -500,8 +845,8 @@
       "Youlong Wu"
     ],
     "year": 2023,
-    "citations": 175,
-    "citations_per_year": 43.8,
+    "citations": 176,
+    "citations_per_year": 44.0,
     "venue": "IEEE Journal on Selected Areas in Communications",
     "arxiv_id": "2209.10382",
     "doi": "10.1109/jsac.2023.3288252",
@@ -512,7 +857,7 @@
     "summary": "Combines discrete variational information bottleneck coding with digital modulation to preserve task-relevant features over noisy channels.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2311.08146",
@@ -525,8 +870,8 @@
       "Yo–Seb Jeon"
     ],
     "year": 2024,
-    "citations": 107,
-    "citations_per_year": 35.7,
+    "citations": 108,
+    "citations_per_year": 36.0,
     "venue": "IEEE Transactions on Cognitive Communications and Networking",
     "arxiv_id": "2311.08146",
     "doi": "10.1109/tccn.2024.3422496",
@@ -537,7 +882,7 @@
     "summary": "Combines discrete constellation mapping with SNR-adaptive modulation selection for digital DeepJSCC over fading channels.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "doi:10.1109/jsac.2025.3531546",
@@ -562,6 +907,55 @@
     "summary": "Jointly optimizes variable-length digital quantization and neural channel coding to decouple rate control from discrete constellation constraints.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2510.26225",
+    "short_name": "BitSemCom",
+    "title": "BitSemCom: A Bit-Level Semantic Communication Framework With Learnable Probabilistic Mapping",
+    "authors": [
+      "Haoshuo Zhang",
+      "Yufei Bo",
+      "Jianhua Mo",
+      "Meixia Tao"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "IEEE Communications Letters",
+    "arxiv_id": "2510.26225",
+    "doi": "10.1109/lcomm.2026.3706984",
+    "url": "https://doi.org/10.1109/lcomm.2026.3706984",
+    "pdf_url": "https://arxiv.org/pdf/2510.26225",
+    "code_url": "https://github.com/bhzhs/BitSemCom",
+    "category": "Nonlinear Transform & Digital-Modulation JSCC",
+    "summary": "Uses a Gumbel-Softmax learnable probabilistic bit mapper for end-to-end differentiable, modulation-agnostic digital JSCC over noisy channels.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/wcnc65185.2026.11555397",
+    "short_name": "MR-NTSCC",
+    "title": "Multi-Reference Nonlinear Transform Source-Channel Coding for Wireless Image Semantic Transmission",
+    "authors": [
+      "Cheng Yuan",
+      "Y Jiang",
+      "Xu Zhu"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "IEEE Wireless Communications and Networking Conference",
+    "arxiv_id": null,
+    "doi": "10.1109/wcnc65185.2026.11555397",
+    "url": "https://doi.org/10.1109/wcnc65185.2026.11555397",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Nonlinear Transform & Digital-Modulation JSCC",
+    "summary": "Extends NTSCC with checkerboard spatial and grouped channel-wise context entropy modeling to improve variable-rate bandwidth allocation.",
+    "date_added": "2026-12-16",
+    "is_core_seed": false,
     "citation_delta": 0
   }
 ]
